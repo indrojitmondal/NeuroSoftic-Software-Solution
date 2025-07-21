@@ -25,7 +25,7 @@ const Header = () => {
 
 
                         <div className='flex gap-2 items-center '><IoMailSharp /> <p className='text-lg'>neurosoftic@gmail.com</p></div>
-                        <div className='flex gap-2 items-center ' ><IoCallSharp /> <p className='text-lg'>+880199610502</p></div>
+                        <div className='flex gap-2 items-center ' ><IoCallSharp /> <p className='text-lg'>+8801996105020 </p></div>
 
 
                     </div>
