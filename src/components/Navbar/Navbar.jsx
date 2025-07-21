@@ -1,50 +1,37 @@
+import { ArrowRight } from 'lucide-react';
 import React from 'react';
 import { NavLink } from 'react-router';
 
 const Navbar = () => {
     return (
-        <div className='w-[90%] mt-8 mx-auto '>
+        <div className="w-[90%] mt-8 mx-auto">
+            <div className="flex items-center justify-between">
+                {/* Logo */}
+                <div>
+                    <img src="/logo.jpg" className="w-28 h-28" alt="logo" />
+                </div>
 
-           <div className='flex items-center justify-around'>
-             {/* logo */}
-             <div>
-                <img src="/logo.jpg" className='w-28 h-28 ' alt="logo" />
+                {/* Menu */}
+                <div className="flex gap-5 text-xl items-center">
+                    <NavLink to="/" className="hover:text-primary duration-200">Home</NavLink>
+                    <NavLink to="/about" className="hover:text-primary duration-200">About Us</NavLink>
+                    <NavLink to="/services" className="hover:text-primary duration-200">Services</NavLink>
+                    <NavLink to="/projects" className="hover:text-primary duration-200">Projects</NavLink>
+                    <NavLink to="/apps" className="hover:text-primary duration-200">Apps</NavLink>
+                    <NavLink to="/products" className="hover:text-primary duration-200">Products</NavLink>
+                    <NavLink to="/blogs" className="hover:text-primary duration-200">Blogs</NavLink>
+
+                   
+                </div>
+                 {/* CTA Button Styled Link */}
+                 <NavLink
+                        to="/contact"
+                        className="ml-4 flex px-4 py-2 rounded-full border border-primary text-primary hover:bg-primary hover:text-white transition duration-300"
+                    >
+                        <p>Contact Us </p>
+                        <ArrowRight size={18} />
+                    </NavLink>
             </div>
-            {/* Menu */}
-            <div className='flex gap-5 text-xl'>
-                <NavLink>
-                    Home
-                </NavLink>
-                <NavLink>
-                    About Us
-                </NavLink>
-                <NavLink>
-                    Services
-                </NavLink>
-                <NavLink>
-                    Projects
-                </NavLink>
-                <NavLink>
-                    Apps
-                </NavLink>
-                <NavLink>
-                    Apps
-                </NavLink>
-                <NavLink>
-                    Products
-                </NavLink>
-                <NavLink>
-                    Blogs
-                </NavLink>
-               
-            </div>
-            <div>
-            <NavLink className={'text-xl'}>
-                   Contact Us
-                </NavLink>
-            </div>
-           </div>
-            
         </div>
     );
 };
