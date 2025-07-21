@@ -1,70 +1,86 @@
 import React from 'react';
-import { FaFacebook, FaInstagram, FaLinkedin, FaSkype, FaTwitter, FaXTwitter } from 'react-icons/fa6';
-
+import {
+    FaFacebook,
+    FaLinkedin,
+    FaXTwitter,
+    FaSkype
+} from 'react-icons/fa6';
+import { FaLocationDot } from "react-icons/fa6";
+import { IoCallSharp, IoMailSharp } from 'react-icons/io5';
 
 const Footer = () => {
-  return (
-    <footer className="bg-gray-900 text-white pt-10 pb-5">
-      <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+    return (
+        <footer className="bg-[#1A2942] text-white pt-10 pb-5">
+            <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
 
-        {/* Logo + Description */}
-        <div>
-          <img src="/logo.jpg" alt="logo" className="w-24 mb-4" />
-          <p className="text-sm text-gray-400">
-            Empowering your business with cutting-edge digital solutions.
-          </p>
-          {/* Social Icons */}
-          <div className="flex gap-4 mt-4">
-            <a href="#" aria-label="Facebook"> <FaFacebook></FaFacebook></a>
+                {/* Logo + Description */}
+                <div>
+                    <img src="/logo.jpg" alt="logo" className="w-20 mb-4" />
+                    <p className="text-sm text-[#B4C5E0] leading-relaxed">
+                        Empowering your business with cutting-edge digital solutions.
+                    </p>
+                    {/* Social Icons */}
+                    <div className="flex flex-wrap gap-3 mt-4">
+                        <a href="#" aria-label="Facebook"><FaFacebook className="text-lg hover:text-blue-500" /></a>
+                        <a href="#" aria-label="LinkedIn"><FaLinkedin className="text-lg hover:text-blue-300" /></a>
+                        <a href="#" aria-label="Twitter"><FaXTwitter className="text-lg hover:text-blue-400" /></a>
+                        <a href="#" aria-label="Skype"><FaSkype className="text-lg hover:text-blue-200" /></a>
+                    </div>
+                </div>
 
-            <a href="#" aria-label="LinkedIn"> <FaLinkedin></FaLinkedin> </a>
-            <a href="#" aria-label="Twitter"> <FaXTwitter></FaXTwitter> </a>
-            <a href="#" aria-label="Skype"><FaSkype></FaSkype></a>
-          </div>
-        </div>
+                {/* Services */}
+                <div>
+                    <h3 className="text-lg font-semibold mb-3">Services</h3>
+                    <ul className="space-y-2 text-sm text-[#B4C5E0]">
+                        <li><a href="#" className="hover:text-white">Website & Software Development</a></li>
+                        <li><a href="#" className="hover:text-white">Mobile App Development</a></li>
+                        <li><a href="#" className="hover:text-white">Data Scraping, AI & Machine Learning</a></li>
+                        <li><a href="#" className="hover:text-white">Portfolio Websites</a></li>
+                        <li><a href="#" className="hover:text-white">Software QA & Testing</a></li>
+                        <li><a href="#" className="hover:text-white">UI/UX Design and Development</a></li>
+                        <li><a href="#" className="hover:text-white">SEO & Digital Marketing</a></li>
+                       
+                    </ul>
+                </div>
 
-            {/* Services */}
-            <div>
-          <h3 className="text-lg font-semibold mb-2">Services</h3>
-          <ul className="space-y-2 text-sm text-gray-400">
-            <li><a href="#">Web Development</a></li>
-            <li><a href="#">Mobile Apps</a></li>
-            <li><a href="#">UI/UX Design</a></li>
-            <li><a href="#">Branding</a></li>
-          </ul>
-        </div>
+                {/* Company */}
+                <div>
+                    <h3 className="text-lg font-semibold mb-3">Company</h3>
+                    <ul className="space-y-2 text-sm text-[#B4C5E0]">
+                        <li><a href="#" className="hover:text-white">About Us</a></li>
+                        <li><a href="#" className="hover:text-white">Projects</a></li>
+                        <li><a href="#" className="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" className="hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
 
-        {/* Company */}
-        <div>
-          <h3 className="text-lg font-semibold mb-2">Company</h3>
-          <ul className="space-y-2 text-sm text-gray-400">
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">Projects</a></li>
-            <li><a href="#">Careers</a></li>
-            <li><a href="#">Contact</a></li>
-          </ul>
-        </div>
+                {/* Contact */}
+                <div>
+                    <h3 className="text-lg font-semibold mb-3">Contact</h3>
+                   
 
-    
+                    <div className='text-md tracking-wide space-x-4 text-right'>
 
-        {/* Support */}
-        <div>
-          <h3 className="text-lg font-semibold mb-2">Contact</h3>
-          <ul className="space-y-2 text-sm text-gray-400">
-            <li><a href="#">Help Center</a></li>
-            <li><a href="#">Terms of Service</a></li>
-            <li><a href="#">Privacy Policy</a></li>
-            <li><a href="#">Sitemap</a></li>
-          </ul>
-        </div>
-      </div>
 
-      {/* Bottom Section */}
-      <div className="border-t border-gray-700 mt-10 pt-5 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} Neurosoftic Software Solution. All rights reserved.
-      </div>
-    </footer>
-  );
+                        <div className=' flex gap-2 items-center '><IoMailSharp /> <p className='text-[#B4C5E0]'>neurosoftic@gmail.com</p></div>
+                        <div className='flex gap-2 items-center ' ><IoCallSharp /> <p className='text-[#B4C5E0]'>+880199610502</p></div>
+
+
+                    </div>
+                    <h3 className="text-lg font-semibold my-3">Our Office</h3>
+                    <div className='flex gap-3 items-center'>
+                         <FaLocationDot /> 
+                         <p className='text-sm text-[#B4C5E0]'>Tower Shopno Chura, 790/7, West Ibrahimpur. kafrul, Dhaka, Bangladesh</p>
+                    </div>
+                </div>
+            </div>
+
+            {/* Bottom Text */}
+            <div className="bg-[#0A2540] text-white border-t border-gray-700 mt-10 pt-5 text-center text-xs sm:text-sm text-gray-500 px-4">
+                © {new Date().getFullYear()} Neurosoftic Software Solution. All rights reserved.
+            </div>
+        </footer>
+    );
 };
 
 export default Footer;
