@@ -1,13 +1,13 @@
 import React from 'react';
 import { FaAngular, FaBootstrap, FaLaravel, FaNode, FaNodeJs, FaPython, FaReact, FaVuejs } from 'react-icons/fa6';
 import { RiNextjsFill } from "react-icons/ri";
-import { SiDotnet, SiFlask, SiMysql, SiPostgresql, SiPython } from "react-icons/si";
+import { SiDotnet, SiFlask, SiJavascript, SiKnexdotjs, SiMysql, SiPhp, SiPostgresql, SiPrisma, SiPython, SiTypescript } from "react-icons/si";
 import { SiBlazor } from "react-icons/si";
 import { DiJqueryLogo, DiMsqlServer } from "react-icons/di";
 import { SiExpress, SiMongodb, SiTailwindcss, SiFirebase, SiVercel, SiCplusplus } from 'react-icons/si';
 import { SiDaisyui } from "react-icons/si";
 import { SiDjango } from "react-icons/si";
-
+import { TbBrandCSharp } from "react-icons/tb";
 const OurTechStack = () => {
     return (
         <div className=' py-5  bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100'>
@@ -184,13 +184,110 @@ const OurTechStack = () => {
                         <div className='flex justify-center'>
                             <div className='text-center'>
                                 <p className='font-bold'>MS-SQL</p>
-                                <DiMsqlServer className='text-red-400' size={60}   />
-                               
-                              
+                                <DiMsqlServer className='text-red-400' size={60} />
+
+
                             </div>
                         </div>
 
-                       
+
+                    </div>
+                </div>
+                <div className='border bg-base-200 shadow-lg rounded-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl border-gray-400 p-4'>
+                    <h1 className='text-center border border-gray-300 p-4 font-bold '>ORMS</h1>
+                    <div className=' grid grid-cols-3  items-center  p-4 text-center '>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>Prisma</p>
+                                <SiPrisma className='text-[#31648C]' size={60} />
+                            </div>
+                        </div>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>Knex</p>
+                                <SiKnexdotjs size={60} className='text-[#FF8144] ' />
+
+                            </div>
+
+                        </div>
+
+                        <div className='flex justify-center'>
+                            <div className='text-center'>
+                                <p className='font-bold'>PyMongo</p>
+                                <div className='flex items-center justify-center gap-3'>
+                                    <SiMongodb size={40} className='text-[#47A248]' />
+                                    <SiPython size={40} className='text-[#3776AB]' />
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+                    </div>
+                </div>
+                <div className='border bg-base-200 shadow-lg rounded-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl border-gray-400 p-4'>
+                    <h1 className='text-center border border-gray-300 p-4 font-bold '>Languages</h1>
+                    <div className=' grid grid-cols-3  items-center  p-4 text-center '>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>C#</p>
+                                <TbBrandCSharp className='text-[#512BD4]' size={60} />
+
+                            </div>
+                        </div>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>PHP</p>
+                                <SiPhp size={60} className='text-[#FF8144] ' />
+
+                            </div>
+
+                        </div>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>TypeScript</p>
+                                <SiTypescript size={60} className='text-[#3178C6] ' />
+
+                            </div>
+
+                        </div>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>JavaScript</p>
+                                <SiJavascript size={60} className='text-[#FCDC00] ' />
+
+                            </div>
+
+                        </div>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>Python</p>
+                              
+                                <SiPython size={40} className='text-[#3776AB]' />
+                            </div>
+
+                        </div>
+
+
+
+
+
+
                     </div>
                 </div>
 
