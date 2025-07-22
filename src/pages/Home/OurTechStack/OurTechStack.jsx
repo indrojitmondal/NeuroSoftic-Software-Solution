@@ -1,9 +1,9 @@
 import React from 'react';
 import { FaAngular, FaBootstrap, FaLaravel, FaNode, FaNodeJs, FaPython, FaReact, FaVuejs } from 'react-icons/fa6';
 import { RiNextjsFill } from "react-icons/ri";
-import { SiDotnet, SiFlask, SiPython } from "react-icons/si";
+import { SiDotnet, SiFlask, SiMysql, SiPostgresql, SiPython } from "react-icons/si";
 import { SiBlazor } from "react-icons/si";
-import { DiJqueryLogo } from "react-icons/di";
+import { DiJqueryLogo, DiMsqlServer } from "react-icons/di";
 import { SiExpress, SiMongodb, SiTailwindcss, SiFirebase, SiVercel, SiCplusplus } from 'react-icons/si';
 import { SiDaisyui } from "react-icons/si";
 import { SiDjango } from "react-icons/si";
@@ -20,7 +20,7 @@ const OurTechStack = () => {
             <div className='grid grid-cols-1 px-6 mt-4 gap-6 md:grid-cols-3'>
                 <div className='border bg-base-200 shadow-lg rounded-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl border-gray-400 p-4'>
                     <h1 className='text-center border border-gray-300 p-4 font-bold '>Frontend Development</h1>
-                    <div className=' grid grid-cols-3 border items-center border-gray-300 p-4 text-center'>
+                    <div className=' grid grid-cols-3  items-center  p-4 text-center'>
                         <div className='flex justify-center'>
 
                             <div>
@@ -94,7 +94,7 @@ const OurTechStack = () => {
                 </div>
                 <div className='border bg-base-200 shadow-lg rounded-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl border-gray-400 p-4'>
                     <h1 className='text-center border border-gray-300 p-4 font-bold '>Backend Development</h1>
-                    <div className=' grid grid-cols-3 border items-center border-gray-300 p-4 text-center '>
+                    <div className=' grid grid-cols-3  items-center  p-4 text-center '>
 
                         <div className='flex justify-center'>
 
@@ -108,8 +108,8 @@ const OurTechStack = () => {
 
                             <div>
                                 <p className='font-bold'>NodeJs</p>
-                            <FaNode size={60} className='text-[#2D692C] ' ></FaNode>
-                        
+                                <FaNode size={60} className='text-[#2D692C] ' ></FaNode>
+
                             </div>
 
                         </div>
@@ -118,8 +118,8 @@ const OurTechStack = () => {
 
                             <div>
                                 <p className='font-bold'>Django</p>
-                            <SiDjango size={60} className='text-[#0C4B33] ' />
-                        
+                                <SiDjango size={60} className='text-[#0C4B33] ' />
+
                             </div>
 
                         </div>
@@ -128,8 +128,8 @@ const OurTechStack = () => {
 
                             <div>
                                 <p className='font-bold'>Flask</p>
-                            <SiFlask size={60} className='text-[#7FBFDC] ' />
-                        
+                                <SiFlask size={60} className='text-[#7FBFDC] ' />
+
                             </div>
 
                         </div>
@@ -138,11 +138,58 @@ const OurTechStack = () => {
 
                             <div>
                                 <p className='font-bold'>ASP.NET</p>
-                            <SiDotnet size={60} className='text-[#7FBFDC] ' />
-                        
+                                <SiDotnet size={60} className='text-[#7FBFDC] ' />
+
                             </div>
 
                         </div>
+
+                    </div>
+                </div>
+                <div className='border bg-base-200 shadow-lg rounded-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl border-gray-400 p-4'>
+                    <h1 className='text-center border border-gray-300 p-4 font-bold '>Databse</h1>
+                    <div className=' grid grid-cols-3  items-center  p-4 text-center '>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>PostgreSQL</p>
+                                <SiPostgresql className='text-[#31648C]' size={60} />
+                            </div>
+                        </div>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>MySQL</p>
+                                <SiMysql size={60} className='text-[#42759C] ' />
+
+                            </div>
+
+                        </div>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>MongoDB</p>
+
+                                <SiMongodb size={60} className='text-[#69A746]' />
+
+
+
+                            </div>
+
+                        </div>
+
+                        <div className='flex justify-center'>
+                            <div className='text-center'>
+                                <p className='font-bold'>MS-SQL</p>
+                                <DiMsqlServer className='text-red-400' size={60}   />
+                               
+                              
+                            </div>
+                        </div>
+
                        
                     </div>
                 </div>
