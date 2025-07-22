@@ -26,7 +26,7 @@ const Navbar = () => {
                  {/* CTA Button Styled Link */}
                  <NavLink
                         to="/contact"
-                        className="ml-4 flex px-4 py-2 rounded-full border border-primary text-primary hover:bg-primary hover:text-white transition duration-300"
+                        className="ml-4 flex items-center  px-4 py-2 rounded-full border border-primary text-primary hover:bg-primary hover:text-white transition duration-300"
                     >
                         <p>Contact Us </p>
                         <ArrowRight size={18} />

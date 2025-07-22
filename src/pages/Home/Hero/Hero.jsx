@@ -5,7 +5,7 @@ const Hero = () => {
   return (
     <div
       id="hero"
-      className="min-h-screen flex items-center  px-4 py-8"
+      className="min-h-[500px] flex items-center  px-4 py-8"
       style={{
         backgroundImage: `url(${bgImage})`,
         backgroundSize: 'cover',
