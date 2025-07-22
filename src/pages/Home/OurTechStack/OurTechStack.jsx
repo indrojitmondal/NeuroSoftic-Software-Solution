@@ -8,9 +8,10 @@ import { SiExpress, SiMongodb, SiTailwindcss, SiFirebase, SiVercel, SiCplusplus 
 import { SiDaisyui } from "react-icons/si";
 import { SiDjango } from "react-icons/si";
 import { TbBrandCSharp } from "react-icons/tb";
+import { IoLogoFirebase } from "react-icons/io5";
 const OurTechStack = () => {
     return (
-        <div className=' py-5  bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100'>
+        <div className=' py-5 pb-10  bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100'>
             <h2 className='text-2xl font-bold text-center'>Our Tech Stack</h2>
             <div className='flex justify-center py-3'>
                 <p className='text-lg'>We use secure, high-performance, and scalable technologies</p>
@@ -277,11 +278,51 @@ const OurTechStack = () => {
 
                             <div>
                                 <p className='font-bold'>Python</p>
-                              
+
                                 <SiPython size={40} className='text-[#3776AB]' />
                             </div>
 
                         </div>
+
+
+
+
+
+
+                    </div>
+                </div>
+                <div className='border bg-base-200 shadow-lg rounded-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl border-gray-400 p-4'>
+                    <h1 className='text-center border border-gray-300 p-4 font-bold '>Real Time Communication</h1>
+                    <div className=' grid grid-cols-3  items-center  p-4 text-center '>
+
+                        <div className='flex justify-center'>
+
+                            <div>
+                                <p className='font-bold'>Firebase</p>
+
+                                <IoLogoFirebase className='text-[#DD2C00]' size={60} />
+                            </div>
+                        </div>
+
+                        <div className='flex justify-center'>
+                            <div className='text-center'>
+                                <p className='font-bold'>WebSocket</p>
+                                <div className=''>
+                                    <img src="/webSocket.png" className='w-14 h-14' alt="" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className='flex justify-center'>
+                            <div className='text-center'>
+                                <p className='font-bold'>SignalR</p>
+                                <div className=''>
+                                    <img src="/signalIR.png" className='w-14 h-14' alt="" />
+                                </div>
+                            </div>
+                        </div>
+
+                        
 
 
 
