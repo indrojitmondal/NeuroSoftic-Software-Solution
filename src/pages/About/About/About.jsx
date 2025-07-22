@@ -5,8 +5,9 @@ import MissionVission from '../../Home/MissionVission/MissionVission';
 const About = () => {
     return (
         <div>
-              <AboutUs></AboutUs>
+              
               <MissionVission></MissionVission>
+              <AboutUs></AboutUs>
         </div>
     );
 };
