@@ -2,8 +2,8 @@ import React from 'react';
 import rightImage from './right.jpg'
 const AboutUs = () => {
     return (
-        <div className='w-[90%] mx-auto py-5 '>
-            <h2 className='text-2xl font-bold text-center'>About US</h2>
+        <div className='py-5 bg-gray-400 '>
+            <h2 className='text-2xl font-bold px-10'>About US</h2>
             <div className='grid grid-cols-1 mt-4 md:grid-cols-2 '>
                 {/* left */}
                 <div className="join join-vertical bg-[#009CCE] text-white  px-5">

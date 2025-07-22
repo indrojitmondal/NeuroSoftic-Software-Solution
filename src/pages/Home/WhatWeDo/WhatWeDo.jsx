@@ -3,7 +3,7 @@ import leftImage from './left.jpg';
 
 const WhatWeDo = () => {
     return (
-        <div className='w-[90%] py-5 mx-auto'>
+        <div className='bg-gray-200 py-5 '>
             <h2 className='text-2xl font-bold text-center'>What We Do</h2>
           
             <div className='grid grid-cols-1 mt-4 md:grid-cols-2 gap-6'>
