@@ -11,11 +11,11 @@ import { IoCallSharp, IoMailSharp } from 'react-icons/io5';
 const Footer = () => {
     return (
         <footer className="bg-[#1A2942] text-white pt-10 pb-5">
-            <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+            <div className="px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
 
                 {/* Logo + Description */}
                 <div>
-                    <img src="/logo.jpg" alt="logo" className="w-20 mb-4" />
+                    <img src="/logo.jpg" alt="logo" className="w-28 h-28 mb-4" />
                     <p className="text-sm text-[#B4C5E0] leading-relaxed">
                         Empowering your business with cutting-edge digital solutions.
                     </p>

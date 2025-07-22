@@ -5,6 +5,7 @@ const WhatWeDo = () => {
     return (
         <div className='w-[90%] py-5 mx-auto'>
             <h2 className='text-2xl font-bold text-center'>What We Do</h2>
+          
             <div className='grid grid-cols-1 mt-4 md:grid-cols-2 gap-6'>
                 {/* Left */}
                 <div>
@@ -19,16 +20,16 @@ const WhatWeDo = () => {
 
                     <div className='flex flex-col gap-3 mt-4 px-5'>
                         <button className='bg-[#f0f0f0] hover:bg-black hover:text-white border border-black text-black py-2 px-4 rounded transition-all duration-300'>
-                        ✅ Web Applications
+                         Web Applications
                         </button>
                         <button className='bg-[#f0f0f0] hover:bg-black hover:text-white border border-black text-black py-2 px-4 rounded transition-all duration-300'>
-                            ✅ Management Software
+                            Management Software
                         </button>
                         <button className='bg-[#f0f0f0] hover:bg-black hover:text-white border border-black text-black py-2 px-4 rounded transition-all duration-300'>
-                            ✅ Mobile Apps
+                            Mobile Apps
                         </button>
                         <button className='bg-[#f0f0f0] hover:bg-black hover:text-white border border-black text-black py-2 px-4 rounded transition-all duration-300'>
-                            ✅ Automation & AI-Based Models
+                             Automation & AI-Based Models
                         </button>
                     </div>
                 </div>
