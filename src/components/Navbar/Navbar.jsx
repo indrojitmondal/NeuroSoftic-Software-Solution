@@ -1,21 +1,19 @@
 import React, { useState } from 'react';
 import { NavLink } from 'react-router';
 import { ArrowRight } from 'lucide-react';
-import { CiMenuBurger } from "react-icons/ci";
+import { CiMenuBurger } from 'react-icons/ci';
+
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-
-  const toggleMenu = () => setMenuOpen((prev) => !prev);
-
+  const toggleMenu = () => setMenuOpen(prev => !prev);
   const handleLinkClick = () => setMenuOpen(false);
 
   return (
-    <nav className="w-[90%] border border-red-500 mb-5 md:mb-10 mt-16 mx-auto">
-      <div className="flex items-center  justify-between">
-
+    <nav className="w-[90%] border border-red-500   md:mb-10 mt-16 mx-auto">
+      <div className="flex items-center justify-between">
         {/* Logo */}
         <div>
-          <img src="/logo.jpg" alt="logo" className="w-28 h-28" />
+          <img src="/logo.jpg" alt="logo" className="w-28 border border-red-600 h-28" />
         </div>
 
         {/* Desktop Menu */}
@@ -27,7 +25,6 @@ const Navbar = () => {
           <NavLink to="/apps" className="hover:text-blue-600 duration-200">Apps</NavLink>
           <NavLink to="/products" className="hover:text-blue-600 duration-200">Products</NavLink>
           <NavLink to="/blogs" className="hover:text-blue-600 duration-200">Blogs</NavLink>
-
           <NavLink
             to="/contact"
             className="ml-4 flex items-center px-4 py-2 rounded-full border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white transition duration-300"
@@ -43,12 +40,9 @@ const Navbar = () => {
           className="md:hidden focus:outline-none z-50 text-blue-600"
           aria-label="Toggle Menu"
         >
-          {/* Hamburger icon */}
           {!menuOpen ? (
-           <CiMenuBurger size={30} />
-
+            <CiMenuBurger size={30} />
           ) : (
-            // Cross icon
             <svg
               className="w-8 h-8"
               fill="none"
@@ -56,7 +50,12 @@ const Navbar = () => {
               viewBox="0 0 24 24"
               xmlns="http://www.w3.org/2000/svg"
             >
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M6 18L18 6M6 6l12 12"
+              />
             </svg>
           )}
         </button>
@@ -75,7 +74,6 @@ const Navbar = () => {
         <NavLink onClick={handleLinkClick} to="/apps" className="block hover:text-blue-600 duration-200">Apps</NavLink>
         <NavLink onClick={handleLinkClick} to="/products" className="block hover:text-blue-600 duration-200">Products</NavLink>
         <NavLink onClick={handleLinkClick} to="/blogs" className="block hover:text-blue-600 duration-200">Blogs</NavLink>
-
         <NavLink
           onClick={handleLinkClick}
           to="/contact"
