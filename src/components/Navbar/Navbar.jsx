@@ -10,7 +10,7 @@ const Navbar = () => {
   const handleLinkClick = () => setMenuOpen(false);
 
   return (
-    <nav className="w-[90%] mt-16 mx-auto">
+    <nav className="w-[90%] border border-red-500 mb-5 md:mb-10 mt-16 mx-auto">
       <div className="flex items-center  justify-between">
 
         {/* Logo */}
