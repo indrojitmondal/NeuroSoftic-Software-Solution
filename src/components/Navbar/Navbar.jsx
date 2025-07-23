@@ -9,11 +9,11 @@ const Navbar = () => {
   const handleLinkClick = () => setMenuOpen(false);
 
   return (
-    <nav className="w-[90%] border border-red-500   md:mb-10 mt-16 mx-auto">
-      <div className="flex items-center justify-between">
+    <nav className="w-[90%]   mt-10  mx-auto p-0">
+      <div className="flex items-center justify-between w-full ">
         {/* Logo */}
         <div>
-          <img src="/logo.jpg" alt="logo" className="w-28 border border-red-600 h-28" />
+          <img src="/logo.jpg" alt="logo" className="w-28  h-28" />
         </div>
 
         {/* Desktop Menu */}
@@ -63,7 +63,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`md:hidden mt-4 space-y-4 text-xl bg-white rounded-lg shadow-lg p-6 transition-all duration-300 ease-in-out ${
+        className={`md:hidden  space-y-4 text-xl bg-white rounded-lg shadow-lg px-6 transition-all duration-300 ease-in-out ${
           menuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0 overflow-hidden'
         }`}
       >
@@ -77,7 +77,7 @@ const Navbar = () => {
         <NavLink
           onClick={handleLinkClick}
           to="/contact"
-          className="inline-flex items-center px-4 py-2 rounded-full border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white transition duration-300"
+          className="inline-flex mb-1 items-center px-4 py-3 rounded-full border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white transition duration-300"
         >
           <p>Contact Us</p>
           <ArrowRight size={18} />
