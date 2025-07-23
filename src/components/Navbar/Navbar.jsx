@@ -14,7 +14,7 @@ const Navbar = () => {
                 {/* Menu */}
                 <div className="flex gap-5 text-xl items-center">
                     <NavLink to="/" className="hover:text-primary duration-200">Home</NavLink>
-                    <NavLink to="/about" className="hover:text-primary duration-200">About Us</NavLink>
+                    <NavLink to="/about-us" className="hover:text-primary duration-200">About Us</NavLink>
                     <NavLink to="/services" className="hover:text-primary duration-200">Services</NavLink>
                     <NavLink to="/projects" className="hover:text-primary duration-200">Projects</NavLink>
                     <NavLink to="/apps" className="hover:text-primary duration-200">Apps</NavLink>

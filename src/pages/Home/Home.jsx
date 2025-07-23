@@ -4,10 +4,15 @@ import AboutUs from './AboutUs/AboutUs';
 import WhatWeDo from './WhatWeDo/WhatWeDo';
 import OurTechStack from './OurTechStack/OurTechStack';
 import MissionVission from './MissionVission/MissionVission';
-
+import { Helmet} from 'react-helmet-async';
 const Home = () => {
     return (
-        <div>
+        <div> 
+
+            <Helmet>
+                <title>Neurosoftic Software Solution</title>
+            </Helmet>
+             
               <Hero></Hero>
                <MissionVission></MissionVission>
               <AboutUs></AboutUs>
