@@ -50,14 +50,19 @@ const services = [
   },
 ];
 
+const handleServices =(service)=>{
+     console.log(service);
+}
+
 const  Category = () => {
   return (
     <div className="w-[90%] mx-auto py-5">
+      
   
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         {services.map((service, index) => (
-          <Link
-            to={service.link}
+          <Link onClick={()=>handleServices(service.title)}
+            // to={service.link}
             key={index}
             className="border rounded-2xl p-6 shadow hover:shadow-lg hover:-translate-y-1 transition duration-300 bg-white text-center"
           >
