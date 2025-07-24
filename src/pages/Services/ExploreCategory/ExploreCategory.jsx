@@ -3,6 +3,12 @@ import { Link } from 'react-router';
 import webImage from './images/web.jpg'
 import mobileAppImage from './images/mobileApps.jpg'
 import apiImage from './images/api.jpg'
+import dataScapingImage from './images/dataScraping.jpg'
+import portfolioImage from './images/portfolio.jpg'
+import testingImage from './images/testing.jpg'
+import uiUxImage from './images/uiUx.jpg'
+import seoImage from './images/seo.jpg'
+import editingImage from './images/editing.jpg'
 const services = [
   {
     title: 'Website & Software Development',
@@ -22,32 +28,32 @@ const services = [
   {
     title: 'Data Scraping, AI & Machine Learning',
     link: '/services/ai-ml',
-    image: 'https://source.unsplash.com/600x400/?ai,machine-learning',
+    image: dataScapingImage,
   },
   {
     title: 'Portfolio & Personal Websites',
     link: '/services/portfolio-websites',
-    image: 'https://source.unsplash.com/600x400/?portfolio,personal',
+    image: portfolioImage,
   },
   {
     title: 'Software & QA Testing',
     link: '/services/software-testing',
-    image: 'https://source.unsplash.com/600x400/?software,testing',
+    image: testingImage,
   },
   {
     title: 'UI/UX Design & Development',
     link: '/services/ui-ux-design',
-    image: 'https://source.unsplash.com/600x400/?ui,ux',
+    image: uiUxImage,
   },
   {
     title: 'SEO & Digital Marketing',
     link: '/services/seo-digital-marketing',
-    image: 'https://source.unsplash.com/600x400/?seo,marketing',
+    image: seoImage,
   },
   {
     title: 'Graphics & Video Editing',
     link: '/services/graphics-video',
-    image: 'https://source.unsplash.com/600x400/?graphics,video',
+    image: editingImage,
   },
 ];
 

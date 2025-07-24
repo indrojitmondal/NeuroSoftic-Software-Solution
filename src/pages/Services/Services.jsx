@@ -1,16 +1,16 @@
 import React from 'react';
 import ExploreCategory from './ExploreCategory/ExploreCategory';
 import { Helmet } from 'react-helmet-async';
-
+import OurTechStack from '../Home/OurTechStack/OurTechStack'
 const Services = () => {
   return (
     <div>
        <Helmet>
        <title>Services – Neurosoftic Software Solution</title>
        </Helmet>
-      <div className="w-full py-10 px-6 bg-gradient-to-r from-[#2F88A7]  to-[#2F88A7] text-white text-center">
+      <div className="w-full py-10 px-6 bg-[#2F88A7] text-white text-center">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">Our Services</h1>
+          <h1 className="text-4xl  font-bold mb-4">Our Services</h1>
           <p className="text-lg md:text-xl mb-6">
             Explore our wide range of professional services crafted to meet your digital needs.
           </p>
@@ -19,6 +19,8 @@ const Services = () => {
       </div>
 
       <ExploreCategory></ExploreCategory>
+      <OurTechStack></OurTechStack>
+      
     </div>
   );
 };
