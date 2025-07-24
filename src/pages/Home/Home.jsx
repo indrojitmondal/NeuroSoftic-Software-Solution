@@ -6,6 +6,7 @@ import OurTechStack from './OurTechStack/OurTechStack';
 import MissionVission from './MissionVission/MissionVission';
 import { Helmet} from 'react-helmet-async';
 import Services from '../Services/Services';
+import ServicesCategory from '../Services/ServicesCategory/ServicesCategory';
 const Home = () => {
     return (
         <div> 
@@ -17,7 +18,9 @@ const Home = () => {
               <Hero></Hero>
                <MissionVission></MissionVission>
               <AboutUs></AboutUs>
-              <Services></Services>
+            
+              <ServicesCategory></ServicesCategory>
+              <OurTechStack></OurTechStack>
         </div>
     );
 };

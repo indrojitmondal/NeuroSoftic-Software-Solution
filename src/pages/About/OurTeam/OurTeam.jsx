@@ -3,7 +3,7 @@ import All from './All/All';
 
 const OurTeam = () => {
   return (
-    <div className='w-[90%] mx-auto py-5'>
+    <div className='w-[90%] mx-auto py-6'>
       <h2 className='text-3xl text-[#0D47A1] font-bold text-center px-4 sm:px-10'>
         Our Team
       </h2>
