@@ -21,10 +21,10 @@ const Footer = () => {
                     </p>
                     {/* Social Icons */}
                     <div className="flex flex-wrap gap-3 mt-4">
-                        <a href="#" aria-label="Facebook"><FaFacebook className="text-lg hover:text-blue-500" /></a>
-                        <a href="#" aria-label="LinkedIn"><FaLinkedin className="text-lg hover:text-blue-300" /></a>
-                        <a href="#" aria-label="Twitter"><FaXTwitter className="text-lg hover:text-blue-400" /></a>
-                        <a href="#" aria-label="Skype"><FaSkype className="text-lg hover:text-blue-200" /></a>
+                        <a href="https://www.facebook.com/neurosoftic" aria-label="Facebook"><FaFacebook className="text-lg hover:text-blue-500" /></a>
+                        <a href="https://www.linkedin.com/company/neurosoftic-software-solution/posts/?feedView=all" aria-label="LinkedIn"><FaLinkedin className="text-lg hover:text-blue-300" /></a>
+                        {/* <a href="#" aria-label="Twitter"><FaXTwitter className="text-lg hover:text-blue-400" /></a>
+                        <a href="#" aria-label="Skype"><FaSkype className="text-lg hover:text-blue-200" /></a> */}
                     </div>
                 </div>
 

@@ -20,7 +20,7 @@ const Header = () => {
               <FaFacebook />
             </a>
             <a
-              href="https://www.linkedin.com/company/neurosoftic" // replace with actual link
+              href="https://www.linkedin.com/company/neurosoftic-software-solution/posts/?feedView=all" // replace with actual link
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
@@ -28,22 +28,7 @@ const Header = () => {
             >
               <FaLinkedin />
             </a>
-            <a
-              href="https://twitter.com/neurosoftic" // replace with actual link
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Twitter"
-              className="hover:text-red-400 cursor-pointer"
-            >
-              <FaXTwitter />
-            </a>
-            <a
-              href="skype:neurosoftic?chat" // skype link example
-              aria-label="Skype"
-              className="hover:text-red-400 cursor-pointer"
-            >
-              <FaSkype />
-            </a>
+            
           </div>
 
           {/* Contact Info */}
