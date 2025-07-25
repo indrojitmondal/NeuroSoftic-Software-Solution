@@ -9,11 +9,13 @@ const Navbar = () => {
   const handleLinkClick = () => setMenuOpen(false);
 
   return (
-    <nav className="w-[90%]   mt-10  mx-auto p-0">
-      <div className="flex items-center justify-between w-full ">
+    
+    <div className='sticky top-0 z-50 bg-white'>
+       <nav className="w-full   mt-10  p-0">
+      <div className="flex items-center justify-between w-10/12 mx-auto ">
         {/* Logo */}
         <div>
-          <img src="/logo.jpg" alt="logo" className="w-28  h-28" />
+          <img src="/logo.jpg" alt="logo" className="w-28  h-20" />
         </div>
 
         {/* Desktop Menu */}
@@ -21,10 +23,11 @@ const Navbar = () => {
           <NavLink to="/" className="hover:text-blue-600 duration-200">Home</NavLink>
           <NavLink to="/about-us" className="hover:text-blue-600 duration-200">About Us</NavLink>
           <NavLink to="/services" className="hover:text-blue-600 duration-200">Services</NavLink>
-          <NavLink to="/projects" className="hover:text-blue-600 duration-200">Projects</NavLink>
-          <NavLink to="/apps" className="hover:text-blue-600 duration-200">Apps</NavLink>
+         
           <NavLink to="/products" className="hover:text-blue-600 duration-200">Products</NavLink>
-          <NavLink to="/blogs" className="hover:text-blue-600 duration-200">Blogs</NavLink>
+          <NavLink to="/career" className="hover:text-blue-600 duration-200">Career</NavLink>
+       
+
           <NavLink
             to="/contact"
             className="ml-4 flex items-center px-4 py-2 rounded-full border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white transition duration-300"
@@ -70,10 +73,10 @@ const Navbar = () => {
         <NavLink onClick={handleLinkClick} to="/" className="block hover:text-blue-600 duration-200">Home</NavLink>
         <NavLink onClick={handleLinkClick} to="/about-us" className="block hover:text-blue-600 duration-200">About Us</NavLink>
         <NavLink onClick={handleLinkClick} to="/services" className="block hover:text-blue-600 duration-200">Services</NavLink>
-        <NavLink onClick={handleLinkClick} to="/projects" className="block hover:text-blue-600 duration-200">Projects</NavLink>
-        <NavLink onClick={handleLinkClick} to="/apps" className="block hover:text-blue-600 duration-200">Apps</NavLink>
+
+
         <NavLink onClick={handleLinkClick} to="/products" className="block hover:text-blue-600 duration-200">Products</NavLink>
-        <NavLink onClick={handleLinkClick} to="/blogs" className="block hover:text-blue-600 duration-200">Blogs</NavLink>
+        <NavLink onClick={handleLinkClick} to="/career" className="block hover:text-blue-600 duration-200">Career</NavLink>
         <NavLink
           onClick={handleLinkClick}
           to="/contact"
@@ -84,6 +87,11 @@ const Navbar = () => {
         </NavLink>
       </div>
     </nav>
+    </div>
+
+   
+    
+  
   );
 };
 
