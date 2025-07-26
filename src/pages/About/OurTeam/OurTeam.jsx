@@ -5,7 +5,7 @@ const OurTeam = () => {
   return (
     <div className='w-[90%] mx-auto py-6'>
       <h2 className='text-3xl text-[#0D47A1] font-bold text-center px-4 sm:px-10'>
-        Our Team
+       Meet Our Team
       </h2>
 
       {/* Buttons */}
@@ -15,23 +15,23 @@ const OurTeam = () => {
             ALL
           </button>
           <button className='bg-[#458FCD] text-white px-4 py-2 rounded-md text-sm md:text-base uppercase'>
-            Project Manager
+            Management
           </button>
           <button className='bg-[#458FCD] text-white px-4 py-2 rounded-md text-sm md:text-base uppercase'>
-            Executive
+            Software Engineer 
           </button>
           <button className='bg-[#458FCD] text-white px-4 py-2 rounded-md text-sm md:text-base uppercase'>
-            Marketing
+            Designer
           </button>
           <button className='bg-[#458FCD] text-white px-4 py-2 rounded-md text-sm md:text-base uppercase'>
-            Software Engineer
+            SQA
           </button>
           <button className='bg-[#458FCD] text-white px-4 py-2 rounded-md text-sm md:text-base uppercase'>
-            QA
+            HR & Admin
           </button>
-          <button className='bg-[#458FCD] text-white px-4 py-2 rounded-md text-sm md:text-base uppercase'>
+          {/* <button className='bg-[#458FCD] text-white px-4 py-2 rounded-md text-sm md:text-base uppercase'>
             HR & ADMIN
-          </button>
+          </button> */}
           <button className='bg-[#458FCD] text-white px-4 py-2 rounded-md text-sm md:text-base uppercase'>
             Consultant
           </button>

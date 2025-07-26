@@ -32,7 +32,7 @@ import { IoLogoFirebase } from 'react-icons/io5';
 const OurTechStack = () => {
   return (
     <div className="py-5 pb-10 bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100">
-      <h2 className="text-2xl font-bold text-center">Our Tech Stack</h2>
+      <h2 className="text-3xl font-bold text-center">Our Tech Stack</h2>
       <div className="flex justify-center py-3">
         <p className="text-lg">
           We use secure, high-performance, and scalable technologies
