@@ -52,8 +52,8 @@ const Footer = () => {
                     <ul className="space-y-2 text-sm text-[#B4C5E0]">
                         <li><a href="/about-us" className="hover:text-white">About Us</a></li>
                         <li><a href="/projects" className="hover:text-white">Projects</a></li>
-                        <li><a href="#" className="hover:text-white">Privacy Policy</a></li>
-                        <li><a href="#" className="hover:text-white">FAQ</a></li>
+                        <li><a href="" className="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="" className="hover:text-white">FAQ</a></li>
                     </ul>
                 </div>
 
@@ -79,7 +79,7 @@ const Footer = () => {
             </div>
 
             {/* Bottom Text */}
-            <div className="bg-[#0A2540] text-white border-t border-gray-700 mt-10 pt-5 text-center text-xs sm:text-sm text-gray-500 px-4">
+            <div className="bg-[#0A2540] text-white border-t border-gray-700 mt-10 pt-5 text-center text-xs sm:text-sm  px-4">
                 © {new Date().getFullYear()} Neurosoftic Software Solution. All rights reserved.
             </div>
         </footer>

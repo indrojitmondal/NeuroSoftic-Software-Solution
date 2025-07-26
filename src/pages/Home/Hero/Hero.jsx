@@ -31,9 +31,7 @@ const Hero = () => {
           Bangladesh’s leading innovator in retail software and intelligent business solutions.
           </p>
           <p className="text-sm sm:text-base text-white">
-            Get the best retail POS software with POS billing for your business.
-            Our solutions cut costs, increase profits, and help your retail store grow faster.
-            Enjoy easy, quick, and accurate billing that keeps your customers happy!
+          Get the most advanced AI-powered retail POS software tailored to streamline your billing process, minimize operational costs, maximize your profits, and deliver a seamless shopping experience that keeps your customers happy.
           </p>
           <div className=' text-center '>
           <Link to={'/services'} className="uppercase text-center bg-[#2F88A7] text-white rounded-xl px-6 py-3 hover:bg-[#1A5C91] transition-colors duration-500 ease-in-out">
