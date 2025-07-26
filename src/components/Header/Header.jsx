@@ -51,7 +51,7 @@ const Header = () => {
             <div className="flex ml-4 items-center ">
               <IoCallSharp className="text-lg" />
               <a href="tel:+8801996105020" className="hover:underline">
-                +8801996105020
+              +8801865613084
               </a>
             </div>
           </div>

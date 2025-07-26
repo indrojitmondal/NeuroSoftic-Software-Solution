@@ -3,13 +3,15 @@ import AboutUs from '../../Home/AboutUs/AboutUs';
 import MissionVission from '../../Home/MissionVission/MissionVission';
 import { Helmet } from 'react-helmet-async';
 import OurTeam from '../OurTeam/OurTeam';
+import Banner from '../Banner/Banner';
 
 const About = () => {
     return (
         <div>
-              <Helmet>
+             <Helmet>
                 <title>About US – Neurosoftic Software Solution</title>
-            </Helmet>
+             </Helmet>
+             <Banner></Banner>
               
               <MissionVission></MissionVission>
               <AboutUs></AboutUs>
