@@ -127,7 +127,7 @@ const Card = ({ title, children }) => (
 // Reusable TechItem component with name above icon
 const TechItem = ({ name, icon }) => (
    
-        <div className="flex   flex-col items-center space-y-2">
+        <div className="flex border border-gray-300 p-2   flex-col items-center space-y-2">
     
         {icon}
          <p className="font-bold">{name}</p>

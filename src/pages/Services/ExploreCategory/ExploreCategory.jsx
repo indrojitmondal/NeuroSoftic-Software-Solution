@@ -79,7 +79,7 @@ const ExploreCategory = () => {
             key={index}
             className="relative group bg-white rounded-2xl shadow hover:shadow-lg transition duration-300 overflow-hidden"
           >
-            <div className="relative w-full h-52 overflow-hidden">
+            <Link to={service.link} className="relative hover:text-[#FFC107] block w-full h-52 overflow-hidden">
               <img
                 src={service.image}
                 alt={service.title}
@@ -87,21 +87,16 @@ const ExploreCategory = () => {
               />
               {/* Overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
-            </div>
+            </Link>
 
-            <div className="p-5 flex flex-col items-center text-center">
+            <Link to={service.link} className="p-5 flex flex-col items-center text-center">
               
              <Link to={service.link}>
                <h3 className="text-xl flex items-center gap-2 hover:underline font-semibold hover:text-[#FFC107] text-gray-800 mb-4">{service.title} <FaArrowCircleUp className='rotate-45 text-xl'></FaArrowCircleUp></h3>
                     
              </Link>
-              {/* <Link
-                to={service.link}
-                className="inline-block bg-[#2F88A7] text-white px-5 py-2 rounded-full hover:bg-[#3d94b4] transition"
-              >
-                Explore
-              </Link> */}
-            </div>
+           
+            </Link>
           </div>
         ))}
       </div>

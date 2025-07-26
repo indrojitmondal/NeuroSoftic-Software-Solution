@@ -20,9 +20,9 @@ const Hero = () => {
       >
         <div className="space-y-4 px-2">
           
-        <h1 className="text-xl sm:text-2xl md:text-4xl font-bold text-white">
+        {/* <h1 className="text-xl sm:text-2xl md:text-4xl font-bold text-white">
             NEUROSOFTIC SOFTWARE SOLUTION 
-          </h1>
+          </h1> */}
           <h1 className="text-xl sm:text-2xl md:text-2xl font-bold text-center text-white">
             BEST SOFTWARE SOLUTION  IN BANGLADESH
           </h1>

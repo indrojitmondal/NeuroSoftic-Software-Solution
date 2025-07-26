@@ -18,6 +18,7 @@ import SEOAndDigitalMarketing from "../pages/Services/ExploreCategory/SEOAndDigi
 import GraphicsAndVideoEditing from "../pages/Services/ExploreCategory/Graphics&VideoEditing/GraphicsAndVideoEditing";
 import ContactUs from "../pages/ContactUs/ContactUs";
 import Career from "../pages/Career/Career";
+import Projects from "../pages/Projects/Projects";
 
 export const router = createBrowserRouter([
     {
@@ -40,6 +41,10 @@ export const router = createBrowserRouter([
         {
           path: '/products',
           element: <Products></Products>
+        },
+        {
+          path: '/projects',
+          element: <Projects></Projects>
         },
         {
           path: '/contact',

@@ -48,7 +48,7 @@ const Header = () => {
                 neurosoftic@gmail.com
               </a>
             </div>
-            <div className="flex ml-4 items-center ">
+            <div className="flex ml-2 md:ml-4 items-center ">
               <IoCallSharp className="text-lg" />
               <a href="tel:+8801996105020" className="hover:underline">
               +8801865613084

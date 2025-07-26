@@ -17,7 +17,7 @@ const Navbar = () => {
         {/* Logo */}
        
            <Link to={'/'}>
-           <img src="/logo.jpg" alt="logo" className="w-28  h-20" />
+           <img src="/logo.png" alt="logo" className="w-28  h-20" />
            </Link>
         
 
