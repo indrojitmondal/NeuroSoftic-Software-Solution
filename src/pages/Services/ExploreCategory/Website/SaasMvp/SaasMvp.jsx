@@ -6,14 +6,7 @@ const SaasMvp = () => {
     <div className="bg-white pt-3 pb-10 px-6">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
         
-        {/* Image Section */}
-        <div className="w-full">
-          <img
-            src={saasImage}
-            alt="SaaS & Startup MVP Development"
-            className="w-full h-auto rounded-xl shadow-md"
-          />
-        </div>
+        
 
         {/* Text Section */}
         <div className="space-y-5">
@@ -35,6 +28,15 @@ const SaasMvp = () => {
           <p className="text-gray-700">
             Whether you're building your first product or scaling a SaaS business, we provide the tools to move fast and build right.
           </p>
+        </div>
+
+        {/* Image Section */}
+        <div className="w-full">
+          <img
+            src={saasImage}
+            alt="SaaS & Startup MVP Development"
+            className="w-full h-auto rounded-xl shadow-md"
+          />
         </div>
       </div>
     </div>

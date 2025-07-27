@@ -14,9 +14,11 @@ const ServicesCategory = () => {
       
 
       <div className='w-[90%] md:w-[80%] mx-auto'>
-        <h1 className='text-4xl text-center text-white font-bold py-5'>
-          Our Services
-        </h1>
+        {/* <h1 className='text-4xl text-center text-white font-bold py-5'>
+          Our  Services 
+        </h1> */}
+        <h1 className='text-4xl font-bold text-center py-5' > <span className='text-white'>Our</span> <span className='text-[#EB6243]'>Services</span> </h1>
+             
 
         <motion.p
           className='text-white text-justify mb-10'

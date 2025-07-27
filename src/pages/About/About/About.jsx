@@ -11,7 +11,7 @@ const About = () => {
              <Helmet>
                 <title>About US – Neurosoftic Software Solution</title>
              </Helmet>
-             <Banner></Banner>
+             {/* <Banner></Banner> */}
               
               <MissionVission></MissionVission>
               <AboutUs></AboutUs>

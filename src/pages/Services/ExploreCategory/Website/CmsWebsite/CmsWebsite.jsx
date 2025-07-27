@@ -3,10 +3,21 @@ import cmsImage from './Images/cms.jpg';
 
 const CmsWebsite = () => {
   return (
-    <div className="bg-white py-3 px-6">
+    <div className="bg-white py-10 px-6">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
         
        
+
+        
+
+         {/* Image Section */}
+         <div className="w-full">
+          <img
+            src={cmsImage}
+            alt="Responsive Website & CMS Development"
+            className="w-full h-auto rounded-xl shadow-md"
+          />
+        </div>
 
         {/* Text Section */}
         <div className="space-y-5">
@@ -28,15 +39,6 @@ const CmsWebsite = () => {
           <p className="text-gray-700">
             Perfect for businesses, content creators, and organizations looking to maintain a beautiful online presence with ease.
           </p>
-        </div>
-
-         {/* Image Section */}
-         <div className="w-full">
-          <img
-            src={cmsImage}
-            alt="Responsive Website & CMS Development"
-            className="w-full h-auto rounded-xl shadow-md"
-          />
         </div>
       </div>
     </div>

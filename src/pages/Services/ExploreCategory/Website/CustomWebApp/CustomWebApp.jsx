@@ -1,5 +1,5 @@
 import React from 'react';
-import customAppImage from './Images/customWeb.jpg'; // Replace with your actual image path
+import customAppImage from './Images/1.jpg'; // Replace with your actual image path
 
 const CustomWebApp = () => {
   return (
@@ -19,7 +19,7 @@ const CustomWebApp = () => {
 
           <ul className="list-disc list-inside text-gray-600 space-y-2">
             <li>Tailored UI/UX based on your users' needs</li>
-            <li>Built using modern frameworks like React & Node.js</li>
+            <li>Built using modern frameworks like React, NextJS & Node.js</li>
             <li>Highly scalable & secure architecture</li>
             <li>Third-party API integrations & automation</li>
             <li>Fully responsive for mobile and desktop</li>
