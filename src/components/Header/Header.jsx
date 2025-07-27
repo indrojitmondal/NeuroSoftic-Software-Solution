@@ -41,7 +41,7 @@ const Header = () => {
           </div>
 
           {/* Contact Info */}
-          <div className="flex  md:flex-row md:space-x-6 text-sm sm:text-base md:text-base text-right space-y-1 md:space-y-0">
+          <div className="flex flex-col md:flex-row md:space-x-6 text-sm sm:text-base md:text-base text-right space-y-1 md:space-y-0">
             <div className="flex ml-2 items-center gap-1 ">
               <IoMailSharp className="text-lg" />
               <a href="mailto:neurosoftic@gmail.com" className="hover:underline">

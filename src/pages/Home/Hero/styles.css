@@ -1,0 +1,5 @@
+@media (max-width: 639px) {
+    .hero-bg-mobile-hide {
+      background-image: none !important;
+    }
+  }

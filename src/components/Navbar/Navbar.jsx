@@ -12,7 +12,7 @@ const Navbar = () => {
   return (
     
     <div className='sticky top-0 z-50   bg-[#FEFEFE]'>
-       <nav className="w-full   mt-10  p-0">
+       <nav className="w-full  mt-14 md:mt-10  p-0">
       <div className="flex items-center justify-between w-10/12 mx-auto ">
         {/* Logo */}
        
