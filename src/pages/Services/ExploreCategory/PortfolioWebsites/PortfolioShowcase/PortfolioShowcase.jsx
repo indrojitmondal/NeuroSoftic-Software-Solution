@@ -4,14 +4,8 @@ const PortfolioShowcase = () => {
   return (
     <div className="bg-white py-3 px-6">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-        <div className="w-full">
-          <img
-            src={portfolioShowcaseImage}
-            alt="Portfolio Showcase"
-            className="w-full h-auto rounded-xl shadow-md"
-          />
-        </div>
-        <div className="space-y-5">
+        
+      <div className="space-y-5">
           <h2 className="text-3xl font-bold text-[#0D47A1]">Professional Portfolio Showcase</h2>
           <p className="text-gray-700 text-lg">
             Display your expertise with a clean, structured layout that highlights your projects, achievements, and contributions.
@@ -24,6 +18,15 @@ const PortfolioShowcase = () => {
             <li>Clean, responsive design</li>
           </ul>
         </div>
+        
+        <div className="w-full">
+          <img
+            src={portfolioShowcaseImage}
+            alt="Portfolio Showcase"
+            className="w-full h-auto rounded-xl shadow-md"
+          />
+        </div>
+       
       </div>
     </div>
   );

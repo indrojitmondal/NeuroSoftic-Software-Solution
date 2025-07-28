@@ -4,7 +4,9 @@ import tenderWise from './logos/tenderWise.png';
 import eduWise from './logos/EduWise.png';
 import fundDei from './logos/funddei.png';
 import tutorWise from './logos/tutorWise.png';
-import m360Ict from './logos/m360ict.png';
+import m360Ict from './logos/m360.jpg';
+import res360 from './logos/res360.jpg';
+import nifty from './logos/nifty.jpg';
 
 const OurClients = () => {
   const logos = [
@@ -12,7 +14,10 @@ const OurClients = () => {
     { src: eduWise },
     { src: fundDei },
     { src: tutorWise },
-    { src: m360Ict }
+    { src: m360Ict },
+    {src: res360},
+    {src: nifty}
+
   ];
 
   return (

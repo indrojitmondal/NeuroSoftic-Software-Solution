@@ -4,13 +4,7 @@ const UiUxDesignComponent = () => {
   return (
     <div className="bg-white py-3 px-6">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-        <div className="w-full">
-          <img
-            src={uiuxImage}
-            alt="UI/UX Design"
-            className="w-full h-auto rounded-xl shadow-md"
-          />
-        </div>
+        
         <div className="space-y-5">
           <h2 className="text-3xl font-bold text-[#1565C0]">
             UI/UX Design & Front-End Experience
@@ -28,6 +22,14 @@ const UiUxDesignComponent = () => {
           <p className="text-gray-700">
             Ensure every pixel matters—design experiences, not just interfaces.
           </p>
+        </div>
+
+        <div className="w-full">
+          <img
+            src={uiuxImage}
+            alt="UI/UX Design"
+            className="w-full h-auto rounded-xl shadow-md"
+          />
         </div>
       </div>
     </div>

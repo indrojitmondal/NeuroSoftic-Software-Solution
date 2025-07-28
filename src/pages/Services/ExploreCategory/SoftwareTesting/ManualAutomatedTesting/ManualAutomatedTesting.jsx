@@ -4,10 +4,7 @@ const ManualAutomatedTesting = () => {
   return (
     <div className="bg-white py-3 px-6">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-        <div className="w-full">
-          <img src={manualTestingImage} alt="Manual & Automated Testing" className="w-full h-auto rounded-xl shadow-md" />
-        </div>
-        <div className="space-y-5">
+      <div className="space-y-5">
           <h2 className="text-3xl font-bold text-[#1565C0]">
             Manual & Automated Testing Solutions
           </h2>
@@ -21,6 +18,12 @@ const ManualAutomatedTesting = () => {
             <li>Regression & smoke testing</li>
           </ul>
         </div>
+        
+        
+        <div className="w-full">
+          <img src={manualTestingImage} alt="Manual & Automated Testing" className="w-full h-auto rounded-xl shadow-md" />
+        </div>
+        
       </div>
     </div>
   );

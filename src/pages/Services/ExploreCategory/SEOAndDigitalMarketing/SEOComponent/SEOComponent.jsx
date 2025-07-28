@@ -4,9 +4,7 @@ const SEOComponent = () => {
   return (
     <div className="bg-white py-6 px-6">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-        <div className="w-full">
-          <img src={seoImage} alt="SEO Optimization" className="w-full rounded-xl shadow-md" />
-        </div>
+       
         <div className="space-y-5">
           <h2 className="text-3xl font-bold text-[#1E88E5]">Search Engine Optimization (SEO)</h2>
           <p className="text-gray-700 text-lg">
@@ -18,6 +16,10 @@ const SEOComponent = () => {
             <li>Technical SEO audit & fixes</li>
             <li>Content SEO & backlink building</li>
           </ul>
+        </div>
+
+        <div className="w-full">
+          <img src={seoImage} alt="SEO Optimization" className="w-full rounded-xl shadow-md" />
         </div>
       </div>
     </div>

@@ -4,9 +4,7 @@ const MobileQA = () => {
   return (
     <div className="bg-white py-3 px-6">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-        <div className="w-full">
-          <img src={mobileQaImage} alt="Mobile QA Testing" className="w-full h-auto rounded-xl shadow-md" />
-        </div>
+        
         <div className="space-y-5">
           <h2 className="text-3xl font-bold text-[#0D47A1]">
             Mobile App QA & Device Testing
@@ -20,6 +18,10 @@ const MobileQA = () => {
             <li>Crash and stability analysis</li>
             <li>Network condition simulation</li>
           </ul>
+        </div>
+
+        <div className="w-full">
+          <img src={mobileQaImage} alt="Mobile QA Testing" className="w-full h-auto rounded-xl shadow-md" />
         </div>
       </div>
     </div>
