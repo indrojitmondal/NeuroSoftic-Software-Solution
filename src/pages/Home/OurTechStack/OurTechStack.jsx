@@ -28,6 +28,12 @@ import {
   SiDjango,
   SiNestjs,
   SiSelenium,
+  SiSpring,
+  SiOracle,
+  SiMariadb,
+  SiRedis,
+  SiNeo4J,
+  SiCockroachlabs,
 } from 'react-icons/si';
 import { DiJqueryLogo, DiMsqlServer } from 'react-icons/di';
 import { TbBrandCSharp } from 'react-icons/tb';
@@ -72,6 +78,8 @@ const OurTechStack = () => {
           <TechItem name="Django" icon={<SiDjango size={60} className="text-[#0C4B33]" />} />
           <TechItem name="Flask" icon={<SiFlask size={60} className="text-[#7FBFDC]" />} />
           <TechItem name="ASP.NET" icon={<SiDotnet size={60} className="text-[#7FBFDC]" />} />
+          <TechItem name="Java Spring" icon={<SiSpring size={60} className="text-[#5BB230]" />} />
+          
           <TechItem name="NextJs" icon={<RiNextjsFill size={60} />} />
           <TechItem name="TypeScript" icon={<SiTypescript size={60} className="text-[#3178C6]" />} />
           <TechItem name="NestJS" icon={<SiNestjs size={60} className="text-[#EA2856]" />} />
@@ -84,6 +92,12 @@ const OurTechStack = () => {
           <TechItem name="MySQL" icon={<SiMysql size={60} className="text-[#42759C]" />} />
           <TechItem name="MongoDB" icon={<SiMongodb size={60} className="text-[#69A746]" />} />
           <TechItem name="MS-SQL" icon={<DiMsqlServer size={60} className="text-red-400" />} />
+          <TechItem name="Oracle" icon={<SiOracle size={60} className="text-red-400" />} />
+          <TechItem name="MariaDB" icon={<SiMariadb size={60} className="text-[#C0765A]" />} />
+          <TechItem name="Redis" icon={<SiRedis size={60} className="text-red-400" />} />
+          <TechItem name="Neo4J" icon={<SiNeo4J size={60} className="text-green-300" />} />
+          <TechItem name="Cockroach DB" icon={<SiCockroachlabs size={60} className="text-[#6933FF]" />} />
+         
         </Card>
 
         {/* ORMs */}
