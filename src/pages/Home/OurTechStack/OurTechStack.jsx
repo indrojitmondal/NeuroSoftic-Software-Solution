@@ -24,6 +24,7 @@ import {
   SiTailwindcss,
   SiDaisyui,
   SiDjango,
+  SiNestjs,
 } from 'react-icons/si';
 import { DiJqueryLogo, DiMsqlServer } from 'react-icons/di';
 import { TbBrandCSharp } from 'react-icons/tb';
@@ -68,6 +69,10 @@ const OurTechStack = () => {
           <TechItem name="Django" icon={<SiDjango size={60} className="text-[#0C4B33]" />} />
           <TechItem name="Flask" icon={<SiFlask size={60} className="text-[#7FBFDC]" />} />
           <TechItem name="ASP.NET" icon={<SiDotnet size={60} className="text-[#7FBFDC]" />} />
+          <TechItem name="NextJs" icon={<RiNextjsFill size={60} />} />
+          <TechItem name="TypeScript" icon={<SiTypescript size={60} className="text-[#3178C6]" />} />
+          <TechItem name="NestJS" icon={<SiNestjs size={60} className="text-[#EA2856]" />} />
+         
         </Card>
 
         {/* Database */}

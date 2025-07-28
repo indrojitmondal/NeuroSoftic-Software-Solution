@@ -4,6 +4,7 @@ import CustomWebApp from './CustomWebApp/CustomWebApp';
 import BusinessSoftware from './BusinessSoftware/BusinessSoftware';
 import CmsWebsite from './CmsWebsite/CmsWebsite';
 import SaasMvp from './SaasMvp/SaasMvp';
+import OurTechStack from '../../../Home/OurTechStack/OurTechStack';
 
 
 
@@ -15,6 +16,7 @@ const Website = () => {
       <BusinessSoftware></BusinessSoftware>
       <SaasMvp></SaasMvp>
       <CmsWebsite></CmsWebsite>
+      <OurTechStack></OurTechStack>
       
     </div>
   );
