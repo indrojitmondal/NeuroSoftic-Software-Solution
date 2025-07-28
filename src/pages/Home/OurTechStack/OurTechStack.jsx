@@ -6,6 +6,8 @@ import {
   FaNode,
   FaVuejs,
   FaReact,
+  FaFlutter,
+  FaAndroid,
 } from 'react-icons/fa6';
 import { RiNextjsFill } from 'react-icons/ri';
 import {
@@ -25,6 +27,7 @@ import {
   SiDaisyui,
   SiDjango,
   SiNestjs,
+  SiSelenium,
 } from 'react-icons/si';
 import { DiJqueryLogo, DiMsqlServer } from 'react-icons/di';
 import { TbBrandCSharp } from 'react-icons/tb';
@@ -118,7 +121,57 @@ const OurTechStack = () => {
             name="SignalR"
             icon={<img src="/signalIR.png" className="w-14 h-14" alt="SignalR" />}
           />
-        </Card>
+        </Card> 
+        {/* Mobile Application */}
+        <Card title="Mobile App Development">
+          <TechItem name="Flutter" icon={<FaFlutter size={60} className="text-[#5CC4F0]" />} />
+          <TechItem
+            name="React Native"
+            icon={<FaReact size={60} className="text-[#5CC4F0]" />}
+         
+         />
+          <TechItem
+            name="Android Studio"
+            icon={<FaAndroid size={60} className="text-[#50B054]" />}
+         
+          />
+        </Card> 
+
+        {/* Data Scraping & AI */}
+        <Card title="Data Scraping & AI">
+          <TechItem name="Selenium" icon={<SiSelenium size={60} className="text-[#01AE00]" />} />
+          <TechItem
+            name="React Native"
+            icon={<FaReact size={60} className="text-[#5CC4F0]" />}
+         
+         />
+          <TechItem
+            name="Android Studio"
+            icon={<FaAndroid size={60} className="text-[#50B054]" />}
+         
+          />
+        </Card> 
+
+         {/* Payment Gateway*/}
+         <Card title="Payment Gateway">
+        
+         <TechItem
+            name="SSLCommerz"
+            icon={<img src="/ssl.png" className="w-14 h-14" alt="WebSocket" />}
+        
+          />
+          <TechItem
+            name="ShurjoPay"
+            icon={<img src="/shurjoPay.png" className="w-14 h-14" alt="WebSocket" />}
+        
+          />
+          <TechItem
+            name="AmarPay"
+            icon={<img src="/aamarpay_logo.png" className="w-14 h-14" alt="WebSocket" />}
+        
+          />
+        </Card> 
+
       </div>
     </div>
   );
