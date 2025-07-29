@@ -4,6 +4,7 @@ import CustomMobileApp from './CustomMobileApp/CustomMobileApp';
 import AndroidAppDev from './AndroidAppDev/AndroidAppDev';
 import MobileInnovation from './MobileInnovation/MobileInnovation';
 import IdeaToApp from './IdeaToApp/IdeaToApp';
+import MobileAppTechStack from './MobileAppTechStack/MobileAppTechStack';
 
 const MobileApp = () => {
     return (
@@ -12,7 +13,8 @@ const MobileApp = () => {
             <CustomMobileApp></CustomMobileApp>
             <AndroidAppDev></AndroidAppDev>
             <MobileInnovation></MobileInnovation>
-            <IdeaToApp></IdeaToApp>
+            <IdeaToApp></IdeaToApp> 
+            <MobileAppTechStack></MobileAppTechStack>
         </div>
     );
 };
