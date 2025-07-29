@@ -8,6 +8,8 @@ import {
   FaReact,
   FaFlutter,
   FaAndroid,
+  FaJava,
+  FaShip,
 } from 'react-icons/fa6';
 import { RiNextjsFill } from 'react-icons/ri';
 import {
@@ -34,6 +36,12 @@ import {
   SiRedis,
   SiNeo4J,
   SiCockroachlabs,
+  SiSqlalchemy,
+  SiTypeorm,
+  SiRedux,
+  SiMqtt,
+  SiPuppeteer,
+  SiNumpy,
 } from 'react-icons/si';
 import { DiJqueryLogo, DiMsqlServer } from 'react-icons/di';
 import { TbBrandCSharp } from 'react-icons/tb';
@@ -103,7 +111,15 @@ const OurTechStack = () => {
         {/* ORMs */}
         <Card title="ORMS">
           <TechItem name="Prisma" icon={<SiPrisma size={60} className="text-[#31648C]" />} />
+          
           <TechItem name="Knex" icon={<SiKnexdotjs size={60} className="text-[#FF8144]" />} />
+         
+          <TechItem name="SQLAlchemy" icon={<SiSqlalchemy size={60} className="text-[#778877]" />} />
+         
+          <TechItem name="DJango ORM" icon={<SiDjango size={60} className="text-[#778877]" />} />
+         <TechItem name="Type ORM" icon={<SiTypeorm size={60} className="text-[#778877]" />} />
+         
+                
           <TechItem
             name="PyMongo"
             icon={
@@ -122,11 +138,14 @@ const OurTechStack = () => {
           <TechItem name="TypeScript" icon={<SiTypescript size={60} className="text-[#3178C6]" />} />
           <TechItem name="JavaScript" icon={<SiJavascript size={60} className="text-[#FCDC00]" />} />
           <TechItem name="Python" icon={<SiPython size={60} className="text-[#3776AB]" />} />
+          <TechItem name="Java" icon={<FaJava size={60} className="text-[#3776AB]" />} />
+        
         </Card>
 
         {/* Real Time */}
         <Card title="Real Time Communication">
           <TechItem name="Firebase" icon={<IoLogoFirebase size={60} className="text-[#DD2C00]" />} />
+         
           <TechItem
             name="WebSocket"
             icon={<img src="/webSocket.png" className="w-14 h-14" alt="WebSocket" />}
@@ -135,6 +154,11 @@ const OurTechStack = () => {
             name="SignalR"
             icon={<img src="/signalIR.png" className="w-14 h-14" alt="SignalR" />}
           />
+           <TechItem name="Web RTK" icon={<SiRedux  size={60} className="text-[#7B5EA7]" />} />
+          <TechItem name="MQTT" icon={<SiMqtt  size={60} className="text-[#881E4F]" />} />
+         
+          <TechItem name="SIP" icon={<FaShip  size={60} className="text-green-400" />} />
+         
         </Card> 
         {/* Mobile Application */}
         <Card title="Mobile App Development">
@@ -155,15 +179,16 @@ const OurTechStack = () => {
         <Card title="Data Scraping & AI">
           <TechItem name="Selenium" icon={<SiSelenium size={60} className="text-[#01AE00]" />} />
           <TechItem
-            name="React Native"
-            icon={<FaReact size={60} className="text-[#5CC4F0]" />}
+            name="Puppeteer"
+            icon={<SiPuppeteer size={60} className="text-[#5CC4F0]" />}
          
          />
-          <TechItem
-            name="Android Studio"
-            icon={<FaAndroid size={60} className="text-[#50B054]" />}
+         <TechItem
+            name="Numpy"
+            icon={<SiNumpy size={60} className="text-[#4D77CF]" />}
          
-          />
+         />
+          
         </Card> 
 
          {/* Payment Gateway*/}
