@@ -9,7 +9,7 @@ const Services = () => {
        <Helmet>
        <title>Services – Neurosoftic Software Solution</title>
        </Helmet>
-       <HeadLine heading={'Our Services'} subHeading={' Explore our wide range of professional services crafted to meet your digital needs.'}></HeadLine>
+       <HeadLine heading={'Services'} subHeading={' Explore our wide range of professional services crafted to meet your digital needs.'}></HeadLine>
       {/* <div className="w-full py-10 px-6 bg-[#2F88A7] text-white text-center">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl  font-bold mb-4">Our Services</h1>

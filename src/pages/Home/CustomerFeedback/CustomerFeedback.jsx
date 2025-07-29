@@ -10,7 +10,7 @@ const CustomerFeedback = () => {
         <span className='text-[#1A66A1]'>What Our Clients</span>{' '}
         <span className='text-[#EB6243]'>Say</span>
       </h1> 
-            <div className='mt-[40px] grid grid-cols-1 gap-12 md:grid-cols-[60%_40%]'>
+            <div className='mt-[40px] grid grid-cols-1  md:grid-cols-[60%_40%]'>
 
                 <div className='bg-[#F2F4F6] px-4'>
 

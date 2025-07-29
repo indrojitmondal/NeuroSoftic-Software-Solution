@@ -4,8 +4,18 @@ import Contact from './Contact/Contact';
 const ContactUs = () => {
     return (
         <div>
-             <HeadLine heading={'Contact Us'} subHeading={`Feel free to reach out with any questions or project inquiries — we're here to help!`} ></HeadLine>
-               <Contact></Contact>
+            {/* headline */}
+            <div className="w-full py-5 px-6 bg-[#2F88A7] text-white text-center">
+                <div className="max-w-4xl mx-auto space-y-3">
+                    <h1 className="text-3xl   font-bold "> <span className='text-[#EB6243]'>Contact Us</span></h1>
+                    <p className="text-lg md:text-xl ">
+                    Contact Us
+Feel free to reach out with any questions or project inquiries — we're here to help!
+                    </p>
+
+                </div>
+            </div>
+            <Contact></Contact>
         </div>
     );
 };
