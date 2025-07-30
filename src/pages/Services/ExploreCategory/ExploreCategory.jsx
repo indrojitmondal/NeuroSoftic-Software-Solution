@@ -99,9 +99,17 @@ const ExploreCategory = () => {
 
   
   
+
+
   const handleToggle = ()=>{
     if(expanded){
         setServices(servicesAll.slice(0,6));
+
+        window.scrollTo({
+          top: 0,
+         
+      });
+  
        
     }
     else{
