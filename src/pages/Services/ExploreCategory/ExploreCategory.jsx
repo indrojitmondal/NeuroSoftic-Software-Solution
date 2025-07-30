@@ -169,7 +169,7 @@ const ExploreCategory = () => {
         
             <button onClick={handleToggle} className='btn  btn-primary border-0 bg-[#F25928]'>
               {
-                expanded ? 'Less Services': 'More Services'
+                expanded ? 'See Top Services': 'More Services'
               }
               
               </button>

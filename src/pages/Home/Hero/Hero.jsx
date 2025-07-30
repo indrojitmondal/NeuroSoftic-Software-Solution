@@ -30,9 +30,9 @@ const Hero = () => {
           Get the best website and software development solutions tailored to your business needs. Our services streamline operations, boost efficiency, and help your brand grow faster. Enjoy modern, user-friendly, and reliable applications that keep your customers engaged and satisfied.
           </p>
          <div className='mt-8'>
-         <Link to={'/services'} className="uppercase  bg-[#2F88A7]  text-white rounded-xl px-6 py-3 hover:bg-[#4791ac] transition-colors duration-500 ease-in-out">
+         <Link to={'/services'} className="uppercase inline-flex items-center gap-1   bg-[#4766C5]  text-white rounded-xl px-6 py-3 hover:bg-[#E86441] transition-colors duration-500 ease-in-out">
             Explore Now 
-
+            <ArrowRight size={18} />
         
           </Link>
          </div>

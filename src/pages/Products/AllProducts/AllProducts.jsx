@@ -6,6 +6,8 @@ import posImage from './Images/pos.jpg'
 import eimsImage from './Images/eims.jpg'
 import lmsImage from './Images/lms.jpg'
 import crmImage from './Images/crm.jpg'
+import hotelImage from './Images/hotel.jpg'
+import resImage from './Images/res.jpg'
 import { Link } from 'react-router';
 
 const AllProducts = () => {
@@ -49,12 +51,12 @@ const AllProducts = () => {
     },
     {
       title: 'Hotel Management System',
-      image: erpImage,
+      image: hotelImage,
       link: '/products/sss'
     },
     {
       title : 'Restaurant Management System',
-      image: erpImage,
+      image: resImage,
       link: '/products/sss'
     }
   ]
