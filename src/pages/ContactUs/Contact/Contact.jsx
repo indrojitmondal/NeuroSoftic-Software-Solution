@@ -7,16 +7,17 @@ import goa from './BrancheImages/goa.png'
 import kochia from './BrancheImages/kochia.png'
 import mum from './BrancheImages/mum.png'
 import locationImage from './BrancheImages/locationIcon.png'
+import { Link } from 'react-router';
 
 const Contact = () => {
     
 
     const branches = [
         {
-            name: 'China town ,east tower lift- 18 office 19/2, noya palton',
+            name: 'Paltan Office',
             image: coim,
 
-            phone: '+88001996105020',
+            phone: '+8801835007385',
 
       
             location: {
@@ -27,9 +28,9 @@ const Contact = () => {
                 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.3265817380375!2d90.41273337516313!3d23.73573077868039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b85eff2a80b3%3A0xc3e4c1c63ff6150c!2sPaltan%20China%20Town!5e0!3m2!1sen!2sbd!4v1753809787016!5m2!1sen!2sbd',
         },
         {
-            name: 'House N-6, Section-6, Block-C, Avenue-4, Mirpur-06, Dhaka-126',
+            name: 'Mirpur Office',
             image: chan,
-            phone: '+88001835007385',
+            phone: '+8801996105020 ',
             location: {
                 name: 'House N-6, Section-6, Block-C, Avenue-4',
                 details: 'Mirpur-06, Dhaka-126',
@@ -41,12 +42,12 @@ const Contact = () => {
 
     const [location, setLocation]=useState('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.3265817380375!2d90.41273337516313!3d23.73573077868039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b85eff2a80b3%3A0xc3e4c1c63ff6150c!2sPaltan%20China%20Town!5e0!3m2!1sen!2sbd!4v1753809787016!5m2!1sen!2sbd')
     
-    const [locationTitle, setLocationTitle]=useState('JRR Towers (2nd Floor)')
-    const [locationDetails, setLocationDetails] = useState('China town ,east tower lift- 18 office 19/2, noya palton');
+    const [locationTitle, setLocationTitle]=useState('China town')
+    const [locationDetails, setLocationDetails] = useState('East tower lift- 18 office 19/2, noya palton');
 
 
 
-    const [selectedBranch, setSelectedBranch] = useState('China town ,east tower lift- 18 office 19/2, noya palton');
+    const [selectedBranch, setSelectedBranch] = useState('Paltan Office');
     const handleBranch = (branch) => {
         setSelectedBranch(branch.name);
         setLocation(branch.googleMapLocation);
@@ -63,13 +64,13 @@ const Contact = () => {
 
                     {
                         branches.map((branch, index) => (
-                            <div onClick={() => handleBranch(branch)} key={index} className={`flex flex-col px-4 py-3 items-center ${selectedBranch == branch.name ? 'border border-[#B0DD1D] rounded-2xl  bg-[#b0dd1d1a] ' : ''}`}>
+                            <Link onClick={() => handleBranch(branch)} key={index} className={`flex flex-col px-4 py-3 items-center ${selectedBranch == branch.name ? 'border border-[#B0DD1D] rounded-2xl  bg-[#b0dd1d1a] ' : ''}`}>
                                 <img className='w-[116px] h-[104px]' src={branch.image} alt="coim" />
                                 <p className='text-xl font-medium'>
                                     {branch.name}
                                 </p>
                                 <p>Phone: {branch.phone}</p>
-                            </div>
+                            </Link>
                         ))
                     }
 
