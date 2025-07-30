@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useRef, useState } from 'react';
 import { Link } from 'react-router';
 import webImage from './images/web.jpg'
 import mobileAppImage from './images/mobileApps.jpg'
@@ -9,9 +9,14 @@ import testingImage from './images/testing.jpg'
 import uiUxImage from './images/uiUx.jpg'
 import seoImage from './images/seo.jpg'
 import editingImage from './images/editing.jpg'
+import hostingImage from './images/hosting.jpg'
+import productDesignImage from './images/product.jpg'
+import networkingImage from './images/networking.jpg'
+import { LiaExternalLinkAltSolid } from "react-icons/lia";
 import { FaArrowUp } from 'react-icons/fa6';
-import { FaArrowCircleLeft, FaArrowCircleUp } from 'react-icons/fa';
-const services = [
+import { FaArrowCircleLeft, FaArrowCircleUp, FaLocationArrow } from 'react-icons/fa';
+import { ArrowUp } from 'lucide-react';
+const servicesAll = [
   {
     id:1,
     title: 'Website & Software Development',
@@ -66,14 +71,51 @@ const services = [
     link: '/services/graphics-video',
     image: editingImage,
   },
+  {
+    id: 10,
+    title: 'Domain & Hosting Services',
+    link: '/services/hosting',
+    image: hostingImage
+  },
+  {
+    id: 11,
+    title: 'Product Branding & Design',
+    link: '/services/product-branding',
+    image: productDesignImage
+  },
+  {
+    id: 12,
+    title: 'Networking Support',
+    link: '/services/networking',
+    image: networkingImage
+  }
 ];
 
+  
 const ExploreCategory = () => {
+
+  const [services, setServices]= useState(servicesAll.slice(0,6));
+  const [expanded, setExpanded]= useState(false);
+
+  
+  
+  const handleToggle = ()=>{
+    if(expanded){
+        setServices(servicesAll.slice(0,6));
+       
+    }
+    else{
+      setServices(servicesAll);
+    }
+    setExpanded(!expanded);
+  }
+
+ 
   return (
     <div  className="w-[90%] mx-auto py-5">
      
-      <div id='all' className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-        {services.map((service, index) => (
+      <div  className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {services?.map((service, index) => (
           <div 
            
             key={index}
@@ -91,22 +133,20 @@ const ExploreCategory = () => {
 
             <div  className="p-5 flex flex-col items-center text-center">
               
-             <div >
-               <Link to={service.link} className="text-xl flex items-center gap-2 hover:underline font-semibold hover:text-[#FFC107] text-gray-800 mb-4">{service.title}
+             <div  >
+               <Link to={service.link} className="text-xl flex items-center gap-2 hover:underline  text-[#2F88A7] font-semibold hover:text-[#EB6243]  mb-4">{service.title} 
+
                 </Link>
 
-                {/* <Link to={service.link} className='text-center flex items-center gap-2'>
-                  Explore 
-                  <FaArrowCircleUp className='rotate-45 text-xl text-[#FFC107]'>
-                  </FaArrowCircleUp>
-                </Link>  */}
+                
 
                 <Link
                 to={service.link}
-                className="inline-block bg-[#2F88A7]   text-white px-4 py-1 rounded-full hover:bg-[#357e99] transition"
+                className="inline-flex gap-4 items-center bg-[#2F88A7]   text-white px-4 py-1 rounded-full hover:bg-[#EB6243] transition"
               >
-                Explore
-              
+                Explore 
+               
+                <FaLocationArrow />
               </Link>  
              </div>
            
@@ -114,7 +154,22 @@ const ExploreCategory = () => {
           </div>
         ))}
       </div>
+     
+     
+      <div className='text-center mt-4'>
+        
+        
+            <button onClick={handleToggle} className='btn  btn-primary border-0 bg-[#F25928]'>
+              {
+                expanded ? 'Less Services': 'More Services'
+              }
+              
+              </button>
 
+
+        
+        </div>
+        
      
       
 

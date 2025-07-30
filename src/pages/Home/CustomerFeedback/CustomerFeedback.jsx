@@ -10,13 +10,13 @@ const CustomerFeedback = () => {
         <span className='text-[#1A66A1]'>What Our Clients</span>{' '}
         <span className='text-[#EB6243]'>Say</span>
       </h1> 
-            <div className='mt-[40px] grid grid-cols-1  md:grid-cols-[60%_40%]'>
+            <div className='mt-[40px] '>
 
                 <div className='bg-[#F2F4F6] px-4'>
 
                     <div>
                         <img src={quoteImage} alt="quote" />
-                        <p className='pl-8 text-[28px]'>I had initial issue with stock availability and delivery. Once the product arrived on site the work has completed very fast(400ft.) Value for money and easy to install. Happy with the product</p>
+                        <p className='pl-8 text-[28px]'> I needed a complete automation system for visa application processing along with a full management and accounting solution. The team delivered exactly what I needed using Python Selenium for automation and built the full system with Next.js and Node.js. Everything works smoothly — I’m truly satisfied with their work.</p>
                     </div>
 
                     <div
@@ -26,7 +26,7 @@ const CustomerFeedback = () => {
                             backgroundPosition: 'center',
                             backgroundSize: 'cover'
                         }}>
-                        <h1 className='text-[32px] font-[600]'>- Samuel Varughese</h1>
+                        <h1 className='text-[32px] font-[600]'>- Farhan Ahmed Rakib</h1>
                         <div className='flex gap-5'>
                             {/* <!-- arrow left icon --> */}
                             <div className="border border-black  rounded-[50%] w-8 h-8">
@@ -60,9 +60,7 @@ const CustomerFeedback = () => {
 
                 </div>
 
-                <div>
-                   <img className='h-full object-cover' src={customerImage} alt="customer" />
-                </div>
+                
 
 
             </div>

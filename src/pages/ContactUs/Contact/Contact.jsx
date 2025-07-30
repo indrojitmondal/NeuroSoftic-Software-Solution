@@ -16,6 +16,7 @@ const Contact = () => {
         {
             name: 'Paltan Office',
             image: coim,
+            address:'19/2 (Lift -18), East Tower , China Town, Noya Palton, Dhaka-1000',
 
             phone: '+8801835007385',
 
@@ -31,6 +32,7 @@ const Contact = () => {
             name: 'Mirpur Office',
             image: chan,
             phone: '+8801996105020 ',
+            address:'House N-6, Section-6, Block-C, Avenue-4 , Mirpur-06, Dhaka-126',
             location: {
                 name: 'House N-6, Section-6, Block-C, Avenue-4',
                 details: 'Mirpur-06, Dhaka-126',
@@ -69,6 +71,7 @@ const Contact = () => {
                                 <p className='text-xl font-medium'>
                                     {branch.name}
                                 </p>
+                                <p>{branch.address}</p>
                                 <p>Phone: {branch.phone}</p>
                             </Link>
                         ))
