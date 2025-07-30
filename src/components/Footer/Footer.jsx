@@ -17,7 +17,7 @@ const Footer = () => {
 
                 {/* Logo + Description */}
                 <div>
-                    <Link to={'/'}><img src="/logo.jpg" alt="logo" className="w-28 h-28 mb-4" /></Link>
+                    <Link to={'/'}><img src="/logo.png" alt="logo" className="w-28 h-28 mb-4" /></Link>
                     <p className="text-sm text-[#B4C5E0] leading-relaxed">
                         Empowering your business with cutting-edge digital solutions.
                     </p>

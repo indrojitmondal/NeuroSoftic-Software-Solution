@@ -1,7 +1,7 @@
 import React from 'react';
 import Marquee from "react-fast-marquee";
 import tenderWise from './logos/tenderWise.png';
-import eduWise from './logos/EduWise.png';
+import denoWatts from './logos/denowatts.svg';
 import fundDei from './logos/funddei.png';
 import tutorWise from './logos/tutorWise.png';
 import m360Ict from './logos/m360.jpg';
@@ -11,7 +11,7 @@ import nifty from './logos/nifty.jpg';
 const OurClients = () => {
   const logos = [
     { src: tenderWise },
-    { src: eduWise },
+    { src: denoWatts },
     { src: fundDei },
     { src: tutorWise },
     { src: m360Ict },
@@ -28,7 +28,7 @@ const OurClients = () => {
       </h1>
 
       <div className=''>
-        <Marquee pauseOnHover={false} speed={50} gradient={false}>
+        <Marquee pauseOnHover={true} speed={50} gradient={false}>
           {logos.map((logo, index) => (
             <div key={index} className=" mx-8">
               <img

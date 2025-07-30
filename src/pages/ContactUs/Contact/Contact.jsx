@@ -21,8 +21,8 @@ const Contact = () => {
 
       
             location: {
-                name: 'China town ,east tower lift- 18 office 19/2',
-                details: 'Noya palton, Dhaka',
+                name: '19/2 (Lift -18),  East Tower ',
+                details: 'China Town, Noya Palton, Dhaka-1000',
             },
             googleMapLocation:
                 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.3265817380375!2d90.41273337516313!3d23.73573077868039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b85eff2a80b3%3A0xc3e4c1c63ff6150c!2sPaltan%20China%20Town!5e0!3m2!1sen!2sbd!4v1753809787016!5m2!1sen!2sbd',
@@ -42,8 +42,8 @@ const Contact = () => {
 
     const [location, setLocation]=useState('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.3265817380375!2d90.41273337516313!3d23.73573077868039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b85eff2a80b3%3A0xc3e4c1c63ff6150c!2sPaltan%20China%20Town!5e0!3m2!1sen!2sbd!4v1753809787016!5m2!1sen!2sbd')
     
-    const [locationTitle, setLocationTitle]=useState('China town')
-    const [locationDetails, setLocationDetails] = useState('East tower lift- 18 office 19/2, noya palton');
+    const [locationTitle, setLocationTitle]=useState('19/2 (Lift -18),  East Tower')
+    const [locationDetails, setLocationDetails] = useState('China Town, Noya Palton, Dhaka-1000');
 
 
 
