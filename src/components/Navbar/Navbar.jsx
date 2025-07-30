@@ -33,13 +33,14 @@ const Navbar = () => {
           <NavLink to="/career" className="hover:text-[#126EAA] duration-200">Career</NavLink>
        
 
-          <NavLink
+          <Link 
+            id='contactBtn'
             to="/contact"
-            className="ml-4 flex items-center bg-[#E86441] px-4 py-2 rounded-full border border-[#E86441] text-white hover:bg-[#4766C5] hover:text-white transition duration-300"
+            className="ml-4 flex items-center bg-[#E86441] px-4 py-2 rounded-full border border-[#E86441] text-white  hover:bg-[#4766C5] hover:text-white  transition duration-300"
           >
             <p>Contact Us</p>
             <ArrowRight size={18} />
-          </NavLink>
+          </Link>
         </div>
 
         {/* Mobile Hamburger Menu Button */}
