@@ -1,7 +1,19 @@
 import React from 'react';
 import { Link } from 'react-router';
-import { FaGlobe, FaMobileAlt, FaCode, FaBrain, FaBriefcase, FaVial, FaPalette, FaChartLine, FaVideo } from 'react-icons/fa';
-
+import {
+  FaGlobe,
+  FaMobileAlt,
+  FaCode,
+  FaBrain,
+  FaBriefcase,
+  FaVial,
+  FaPalette,
+  FaChartLine,
+  FaVideo,
+  FaServer,       // for Domain & Hosting
+  FaHandsHelping, // for IT Consultation
+  FaNetworkWired  // for Networking Support
+} from 'react-icons/fa';
 const services = [
   {
     id: 1,
@@ -28,25 +40,25 @@ const services = [
     link: '/services/ai-ml',
   },
   {
-    id:5,
+    id: 5,
     icon: <FaBriefcase className="text-2xl text-yellow-600" />,
     title: 'Portfolio & Personal Websites',
     link: '/services/portfolio-websites',
   },
   {
-    id:6,
+    id: 6,
     icon: <FaVial className="text-2xl text-red-600" />,
     title: 'Software & QA Testing',
     link: '/services/software-testing',
   },
   {
-    id:7,
+    id: 7,
     icon: <FaPalette className="text-2xl text-indigo-600" />,
     title: 'UI/UX Design & Development',
     link: '/services/ui-ux-design',
   },
   {
-    id:8,
+    id: 8,
     icon: <FaChartLine className="text-2xl text-emerald-600" />,
     title: 'SEO & Digital Marketing',
     link: '/services/seo-digital-marketing',
@@ -57,7 +69,26 @@ const services = [
     title: 'Graphics & Video Editing',
     link: '/services/graphics-video',
   },
+  {
+    id: 10,
+    icon: <FaServer className="text-2xl text-cyan-600" />,
+    title: 'Domain & Hosting Services',
+    link: '/services/hosting',
+  },
+  {
+    id: 11,
+    icon: <FaHandsHelping className="text-2xl text-fuchsia-600" />,
+    title: 'IT Consultation',
+    link: '/services/it-consultation',
+  },
+  {
+    id: 12,
+    icon: <FaNetworkWired className="text-2xl text-lime-600" />,
+    title: 'Networking Support',
+    link: '/services/networking',
+  },
 ];
+
 
 const handleServices =(service)=>{
      console.log(service);

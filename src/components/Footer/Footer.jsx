@@ -17,7 +17,12 @@ const Footer = () => {
 
                 {/* Logo + Description */}
                 <div>
-                    <Link to={'/'}><img src="/logo.png" alt="logo" className="w-28 h-28 mb-4" /></Link>
+                    <div className='bg-white w-28'>
+
+                    
+                    <Link to={'/'}><img src="/logo.png" alt="logo" className="w-full  h-28 mb-4" /></Link>
+                    </div>
+                    
                     <p className="text-sm text-[#B4C5E0] leading-relaxed">
                         Empowering your business with cutting-edge digital solutions.
                     </p>
@@ -72,9 +77,21 @@ const Footer = () => {
 
                     </div>
                     <h3 className="text-lg font-semibold my-3">Our Office</h3>
+                   
+                    <div className='space-y-3'>
                     <div className='flex gap-3 items-center'>
-                         <FaLocationDot /> 
-                         <p className='text-sm text-[#B4C5E0]'>Tower Shopno Chura, 790/7, West Ibrahimpur. kafrul, Dhaka, Bangladesh</p>
+                         <FaLocationDot size={20} /> 
+                         <p className='text-sm text-[#B4C5E0]'>Capital Super Market, Shop# 35, (1st Floor), 104, Green Road, Dhaka-1215</p>
+                    </div>
+                    
+                    <div className='flex gap-3 items-center'>
+                         <FaLocationDot size={20} /> 
+                         <p className='text-sm text-[#B4C5E0]'>19/2 (Lift -18), East Tower , China Town, Noya Palton, Dhaka-1000</p>
+                    </div>
+                    <div className='flex gap-3 items-center'>
+                         <FaLocationDot size={20} /> 
+                         <p className='text-sm text-[#B4C5E0]'>House N-6, Section-6, Block-C, Avenue-4 , Mirpur-06, Dhaka-126</p>
+                    </div>
                     </div>
                 </div>
             </div>

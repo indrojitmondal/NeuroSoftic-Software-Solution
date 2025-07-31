@@ -11,7 +11,7 @@ const Navbar = () => {
   
   return (
     
-    <div className='sticky top-0 z-50   bg-[#c7bfbf]'>
+    <div className='sticky top-0 z-50   bg-white '>
        <nav className="w-full  mt-14 md:mt-10  p-0">
       <div className="flex items-center justify-between w-10/12 mx-auto ">
         {/* Logo */}
@@ -36,7 +36,7 @@ const Navbar = () => {
           <Link 
             id='contactBtn'
             to="/contact"
-            className="ml-4 flex items-center bg-[#E86441] px-4 py-2 rounded-full border border-[#E86441] text-white  hover:bg-[#4766C5] hover:text-white  transition duration-300"
+            className="ml-4 flex items-center bg-[#E86441] px-4 py-2 rounded-full  text-white  hover:bg-[#4766C5] hover:text-white  transition duration-300"
           >
             <p>Contact Us</p>
             <ArrowRight size={18} />

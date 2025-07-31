@@ -12,50 +12,28 @@ const CustomerFeedback = () => {
       </h1> 
             <div className='mt-[40px] '>
 
-                <div className='bg-[#F2F4F6] px-4'>
+                <div className='bg-[#F2F4F6] grid grid-cols-1 gap-8 md:grid-cols-2 px-4'>
 
-                    <div>
-                        <img src={quoteImage} alt="quote" />
-                        <p className='pl-8 text-[28px]'> I needed a complete automation system for visa application processing along with a full management and accounting solution. The team delivered exactly what I needed using Python Selenium for automation and built the full system with Next.js and Node.js. Everything works smoothly — I’m truly satisfied with their work.</p>
+                    <div className='py-10'>
+                        <img src={quoteImage} className='w-10 h-10' alt="quote" />
+                        <p className='pl-8 text-lg'> I needed a complete automation system for visa application processing along with a full management and accounting solution. The team delivered exactly what I needed using Python Selenium for automation and built the full system with Next.js and Node.js. Everything works smoothly — I’m truly satisfied with their work.</p>
+                         < div>
+                         <h1 className='text-xl font-bold text-right'>- Farhan Ahmed Rakib</h1>
+                      
+                         </div>
+                    
                     </div>
 
-                    <div
-                        className='mt-28 ml-5 flex justify-between items-center py-10 px-5'
-                        style={{
-                            backgroundImage: `url(${bgImage})`,
-                            backgroundPosition: 'center',
-                            backgroundSize: 'cover'
-                        }}>
-                        <h1 className='text-[32px] font-[600]'>- Farhan Ahmed Rakib</h1>
-                        <div className='flex gap-5'>
-                            {/* <!-- arrow left icon --> */}
-                            <div className="border border-black  rounded-[50%] w-8 h-8">
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    fill="none"
-                                    viewBox="0 0 24 24"
-                                    strokeWidth="1.5"
-                                    stroke="currentColor"
-                                    className="size-4 translate-x-2 translate-y-2 -rotate-135"
-                                >
-                                    <path
-                                        strokeLinecap="round"
-                                        strokeLinejoin="round"
-                                        d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"
-                                    />
-                                </svg>
-                            </div>
-
-                            {/* <!-- arrow right icon --> */}
-                            <div class="border border-black  rounded-[50%] w-8 h-8">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4 translate-x-2 translate-y-2 rotate-45 ">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
-                                </svg>
-
-                            </div>
-
-                        </div>
+                    <div className='py-10'>
+                        <img src={quoteImage} className='w-10 h-10' alt="quote" />
+                        <p className='pl-8 text-lg'> I needed a fast, user-friendly, and scalable e-commerce platform. The team built the entire system using the MERN stack, and the result was beyond impressive. From dynamic product listings and secure user authentication to smooth checkout and order management — everything was perfectly implemented. The site performs flawlessly across devices. I’m really happy with their professionalism and technical skills.</p>
+                         < div>
+                         <h1 className='text-xl font-bold text-right'>- Arefin Mahmud Tanim</h1>
+                      
+                         </div>
+                    
                     </div>
+
 
 
                 </div>

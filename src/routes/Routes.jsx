@@ -19,6 +19,18 @@ import GraphicsAndVideoEditing from "../pages/Services/ExploreCategory/Graphics&
 import ContactUs from "../pages/ContactUs/ContactUs";
 import Career from "../pages/Career/Career";
 import Projects from "../pages/Projects/Projects";
+import Hosting from "../pages/Services/ExploreCategory/Hosting/Hosting";
+import ITConsultation from "../pages/Services/ExploreCategory/ITConsultation/ITConsultation";
+import Networking from "../pages/Services/ExploreCategory/Networking/Networking";
+import ERP from "../pages/Products/ProductLists/ERP/ERP";
+import HRM from "../pages/Products/ProductLists/HRM/HRM";
+import ECommerce from "../pages/Products/ProductLists/E-commerce/ECommerce";
+import POS from "../pages/Products/ProductLists/POS/POS";
+import EMIS from "../pages/Products/ProductLists/EMIS/EMIS";
+import LMS from "../pages/Products/ProductLists/LMS/LMS";
+import CRM from "../pages/Products/ProductLists/CRM/CRM";
+import HMS from "../pages/Products/ProductLists/HMS/HMS";
+import RMS from "../pages/Products/ProductLists/RMS/RMS";
 
 export const router = createBrowserRouter([
     {
@@ -41,6 +53,42 @@ export const router = createBrowserRouter([
         {
           path: '/products',
           element: <Products></Products>
+        },
+        {
+          path: '/products/ERP',
+          element: <ERP></ERP>
+        },
+        {
+          path: '/products/HRM',
+          element: <HRM></HRM>
+        },
+        {
+          path: '/products/e-commerce',
+          element: <ECommerce></ECommerce>
+        },
+        {
+          path: '/products/POS',
+          element: <POS></POS>
+        },
+        {
+          path: '/products/EMIS',
+          element: <EMIS></EMIS>
+        },
+        {
+          path: '/products/LMS',
+          element: <LMS></LMS>
+        },
+        {
+          path: '/products/CRM',
+          element: <CRM></CRM>
+        },
+        {
+          path: '/products/HMS',
+          element: <HMS></HMS>
+        },
+        {
+          path: '/products/RMS',
+          element: <RMS></RMS>
         },
         {
           path: '/projects',
@@ -90,6 +138,18 @@ export const router = createBrowserRouter([
         {
           path: '/services/graphics-video',
           element: <GraphicsAndVideoEditing></GraphicsAndVideoEditing>
+        },
+        {
+          path: '/services/hosting',
+          element: <Hosting></Hosting>
+        },
+        {
+          path: '/services/it-consultation',
+          element : <ITConsultation></ITConsultation>
+        },
+        {
+          path: '/services/networking',
+          element : <Networking></Networking>
         }
 
       ]
