@@ -4,7 +4,7 @@ import { Link } from 'react-router';
 
 const Card = ({employee}) => {
     return (
-        <div className='bg-[#458FCD] border border-[#458FCD] transform transition-transform duration-300 hover:scale-105  rounded-xl'>
+        <div className='bg-[#458FCD] border border-[#458FCD] transform transition-transform duration-300  hover:scale-105 rounded-xl'>
         <img className='h-[300px]  w-full  rounded-t-xl' src={employee.Image} alt="Indrojit" />
         <div className='p-4 text-white flex items-center  justify-between '>
           <div>

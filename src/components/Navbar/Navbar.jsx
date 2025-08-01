@@ -13,7 +13,7 @@ const Navbar = () => {
     
     <div className='sticky top-0 z-50   bg-white '>
        <nav className="w-full  mt-14 md:mt-10  p-0">
-      <div className="flex items-center justify-between w-10/12 mx-auto ">
+      <div className="flex items-center  justify-between w-10/12 mx-auto ">
         {/* Logo */}
        
            <Link to={'/'}>
@@ -35,15 +35,17 @@ const Navbar = () => {
           <NavLink to="/career" className="hover:text-[#126EAA] duration-200">Career</NavLink>
        
 
-          <Link 
+        
+        </div>
+
+        <Link 
             id='contactBtn'
             to="/contact"
-            className="ml-4 flex items-center bg-[#E86441] px-4 py-2 rounded-full  text-white  hover:bg-[#4766C5] hover:text-white  transition duration-300"
+            className="ml-4 text-xl hidden md:flex items-center bg-[#E86441] px-4 py-2 rounded-full  text-white  hover:bg-[#4766C5] hover:text-white  transition duration-300"
           >
             <p>Contact Us</p>
             <ArrowRight size={18} />
           </Link>
-        </div>
 
         {/* Mobile Hamburger Menu Button */}
         <button
