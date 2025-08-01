@@ -7,16 +7,31 @@ import tutorWise from './logos/tutorWise.png';
 import m360Ict from './logos/m360.jpg';
 import res360 from './logos/res360.jpg';
 import nifty from './logos/nifty.jpg';
+import { Link } from 'react-router';
 
 const OurClients = () => {
   const logos = [
-    { src: tenderWise },
-    { src: denoWatts },
-    { src: fundDei },
-    { src: tutorWise },
-    { src: m360Ict },
-    {src: res360},
-    {src: nifty}
+    { src: tenderWise, 
+      link: 'https://tenderwise.com.bd/'
+    },
+    { src: denoWatts,
+      link: 'https://denowatts.com/'
+     },
+    { src: fundDei,
+      link: 'https://funddei.com/'
+     },
+    { src: tutorWise,
+      link: 'https://tutorwise.com.bd/'
+     },
+    { src: m360Ict,
+      link: 'https://www.m360ict.com/'
+     },
+    {src: res360 ,
+      link: ''
+    },
+    {src: nifty,
+      link: 'https://niftyitsolution.com/'
+    }
 
   ];
 
@@ -31,11 +46,13 @@ const OurClients = () => {
         <Marquee pauseOnHover={true} speed={50} gradient={false}>
           {logos.map((logo, index) => (
             <div key={index} className=" mx-8">
+              <Link target='_blank' to={logo.link}>
               <img
                 className='w-40 h-40 object-contain'
                 src={logo.src}
                 alt={`logo-${index}`}
               />
+              </Link>
             </div>
           ))}
         </Marquee>
