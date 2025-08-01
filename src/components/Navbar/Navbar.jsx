@@ -26,10 +26,12 @@ const Navbar = () => {
    
           <NavLink to="/" className="hover:text-[#126EAA]  duration-200">Home</NavLink>
           <NavLink to="/products" className="hover:text-[#126EAA] duration-200">Products</NavLink>
-          <NavLink to="/about-us" className="hover:text-[#126EAA] duration-200">About Us</NavLink>
-          <NavLink to="/services" className="hover:text-[#126EAA] duration-200">Services</NavLink>
+         <NavLink to="/services" className="hover:text-[#126EAA] duration-200">Services</NavLink>
          
           <NavLink to="/projects" className= "hover:text-[#126EAA] duration-200">Projects</NavLink>
+          <NavLink to="/about-us" className="hover:text-[#126EAA] duration-200">About Us</NavLink>
+          
+
           <NavLink to="/career" className="hover:text-[#126EAA] duration-200">Career</NavLink>
        
 
@@ -78,11 +80,12 @@ const Navbar = () => {
       >
         <NavLink onClick={handleLinkClick} to="/" className="block hover:text-blue-600 duration-200">Home</NavLink>
         <NavLink onClick={handleLinkClick} to="/products" className="block hover:text-blue-600 duration-200">Products</NavLink>
-        <NavLink onClick={handleLinkClick} to="/about-us" className="block hover:text-blue-600 duration-200">About Us</NavLink>
         <NavLink onClick={handleLinkClick} to="/services" className="block hover:text-blue-600 duration-200">Services</NavLink>
 
 
         <NavLink onClick={handleLinkClick} to="/projects" className="block hover:text-blue-600 duration-200">Projects</NavLink>
+        <NavLink onClick={handleLinkClick} to="/about-us" className="block hover:text-blue-600 duration-200">About Us</NavLink>
+       
         <NavLink onClick={handleLinkClick} to="/career" className="block hover:text-blue-600 duration-200">Career</NavLink>
         <NavLink
           onClick={handleLinkClick}

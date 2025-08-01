@@ -70,18 +70,9 @@ const productsAll = [
 
 
 const AllProducts = () => {
-  const [products, setProducts] = useState(productsAll.slice(0, 6));
-  const [expanded, setExpanded] = useState(false);
+  const [products, setProducts] = useState(productsAll);
+  
 
-  const handleToggle = () => {
-    if (expanded) {
-      setProducts(productsAll.slice(0, 6));
-      window.scrollTo({ top: 0 });
-    } else {
-      setProducts(productsAll);
-    }
-    setExpanded(!expanded);
-  };
 
   return (
     <div className="w-[90%] mx-auto py-5">
@@ -123,15 +114,7 @@ const AllProducts = () => {
         ))}
       </div>
 
-      {/* Toggle Button */}
-      <div className="text-center mt-4">
-        <button
-          onClick={handleToggle}
-          className="btn btn-primary border-0 bg-[#F25928]"
-        >
-          {expanded ? 'See Top Products' : 'More Products'}
-        </button>
-      </div>
+     
     </div>
   );
 };
