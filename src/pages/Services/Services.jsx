@@ -3,6 +3,7 @@ import ExploreCategory from './ExploreCategory/ExploreCategory';
 import { Helmet } from 'react-helmet-async';
 import OurTechStack from '../Home/OurTechStack/OurTechStack'
 import HeadLine from '../../components/HeadLine/HeadLine';
+import DevelopmentProcess from '../Home/DevelopmentProcess/DevelopmentProcess';
 const Services = () => {
   return (
     <div>
@@ -21,7 +22,8 @@ const Services = () => {
       </div> */}
 
       <ExploreCategory></ExploreCategory>
-      <OurTechStack></OurTechStack>
+      <OurTechStack></OurTechStack> 
+      <DevelopmentProcess></DevelopmentProcess>
       
     </div>
   );
