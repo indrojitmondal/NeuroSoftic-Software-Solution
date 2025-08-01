@@ -36,13 +36,9 @@ const CustomerFeedback = () => {
 
                 <motion.div
                 
-                variants={isMobile? false: fadeIn('right', 0.5)}
-           
-               
-                initial={isMobile ? false : 'hidden'}
-                whileInView={isMobile? false: 'show'}
-                animate={isMobile ? false : 'show'}
-
+                variants={!isMobile ? fadeIn('right', 0.5) : {}}
+                initial="hidden"
+                whileInView={!isMobile ? "show" : "hidden"}
                 viewport={{ once: false, amount: 0.7 }}
                 
                 className='bg-[#F2F4F6] grid grid-cols-1 gap-8 md:grid-cols-2 px-4'>
