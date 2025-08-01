@@ -23,10 +23,11 @@ const Home = () => {
               <AboutUs></AboutUs>
             
               <ServicesCategory></ServicesCategory>
+              <DevelopmentProcess></DevelopmentProcess>
               <OurTechStack></OurTechStack>
               <OurClients></OurClients>
               <CustomerFeedback></CustomerFeedback> 
-              <DevelopmentProcess></DevelopmentProcess>
+             
         </div>
     );
 };

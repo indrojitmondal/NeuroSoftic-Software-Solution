@@ -55,7 +55,7 @@ const OurTechStack = () => {
       <h1 className='text-4xl font-bold text-center'> <span className='text-[#1A66A1]'>Our</span> <span className='text-[#EB6243]'>Tech Stack</span> </h1>
              
       <div className="flex justify-center py-3">
-        <p className="text-lg">
+        <p className="text-lg text-center p-4">
           We use secure, high-performance, and scalable technologies
         </p>
       </div>

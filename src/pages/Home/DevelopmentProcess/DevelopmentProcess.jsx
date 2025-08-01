@@ -34,7 +34,7 @@ const DevelopmentProcess = () => {
               
                <div className='text-center'>
                 <h1 className='text-4xl'>Software Development <span className='text-[#EB6243]'>Process</span></h1>
-                <p className='w-1/2 py-3 text-lg mx-auto'>Our software development process empowers teams to build projects from the ground up with streamlined efficiency, crystal-clear communication, and pinpoint accuracy</p>
+                <p className='md:w-1/2 py-3 px-4 text-lg md:mx-auto'>Our software development process empowers teams to build projects from the ground up with streamlined efficiency, crystal-clear communication, and pinpoint accuracy</p>
                 </div>
 
                 <div className='w-[90%] mx-auto grid grid-cols-2 md:grid-cols-4'>
@@ -43,8 +43,8 @@ const DevelopmentProcess = () => {
                         process.map((p,i)=>( 
                         <div key={i}>
                             <img src={p.image} alt={p.title} />
-                            <h2 className='text-2xl font-bold'>{p.title}</h2>
-                            <p className='text-lg py-3'>{p.description}</p>
+                            <h2 className='text-xl md:text-2xl font-bold'>{p.title}</h2>
+                            <p className='md:text-lg py-3'>{p.description}</p>
                          </div>))
                     }
 
