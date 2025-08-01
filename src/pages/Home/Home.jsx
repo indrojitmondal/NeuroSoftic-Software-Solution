@@ -9,6 +9,7 @@ import Services from '../Services/Services';
 import ServicesCategory from '../Services/ServicesCategory/ServicesCategory';
 import OurClients from './OurClients/OurClients';
 import CustomerFeedback from './CustomerFeedback/CustomerFeedback';
+import DevelopmentProcess from './DevelopmentProcess/DevelopmentProcess';
 const Home = () => {
     return (
         <div> 
@@ -24,7 +25,8 @@ const Home = () => {
               <ServicesCategory></ServicesCategory>
               <OurTechStack></OurTechStack>
               <OurClients></OurClients>
-              <CustomerFeedback></CustomerFeedback>
+              <CustomerFeedback></CustomerFeedback> 
+              <DevelopmentProcess></DevelopmentProcess>
         </div>
     );
 };

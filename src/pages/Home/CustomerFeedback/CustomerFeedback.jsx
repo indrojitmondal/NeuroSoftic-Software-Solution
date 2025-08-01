@@ -16,7 +16,7 @@ const CustomerFeedback = () => {
 
                     <div className='py-10'>
                         <img src={quoteImage} className='w-10 h-10' alt="quote" />
-                        <p className='pl-8 text-lg h-[180px]'> I needed a complete automation system for visa application processing along with a full management and accounting solution. The team delivered exactly what I needed using Python Selenium for automation and built the full system with Next.js and Node.js. Everything works smoothly — I’m truly satisfied with their work.</p>
+                        <p className='pl-8 text-lg md:h-[180px]'> I needed a complete automation system for visa application processing along with a full management and accounting solution. The team delivered exactly what I needed using Python Selenium for automation and built the full system with Next.js and Node.js. Everything works smoothly — I’m truly satisfied with their work.</p>
                          < div style={{
                             backgroundImage: `url(${bgImage})`,
                             backgroundPosition: 'center',
@@ -30,7 +30,7 @@ const CustomerFeedback = () => {
 
                     <div className='py-10'>
                         <img src={quoteImage} className='w-10 h-10' alt="quote" />
-                        <p className='pl-8 h-[180px] text-lg'> I needed a fast, user-friendly, and scalable e-commerce platform. The team built the entire system using the MERN stack, and the result was beyond impressive. From dynamic product listings and secure user authentication to smooth checkout and order management — everything was perfectly implemented. The site performs flawlessly across devices. I’m really happy with their professionalism and technical skills.</p>
+                        <p className='pl-8 md:h-[180px] text-lg'> I needed a fast, user-friendly, and scalable e-commerce platform. The team built the entire system using the MERN stack, and the result was beyond impressive. From dynamic product listings and secure user authentication to smooth checkout and order management — everything was perfectly implemented. The site performs flawlessly across devices. I’m really happy with their professionalism and technical skills.</p>
                          < div style={{
                             backgroundImage: `url(${bgImage})`,
                             backgroundPosition: 'center',
