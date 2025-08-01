@@ -35,7 +35,7 @@ const CustomerFeedback = () => {
             <div className='mt-[40px] '>
 
                 <motion.div
-                variants={fadeIn('left', 0.5)}
+                variants={fadeIn('right', 0.5)}
            
                
                 initial={isMobile ? false : 'hidden'}
