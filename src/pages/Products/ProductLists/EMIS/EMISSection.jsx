@@ -15,7 +15,7 @@ const EMISSection = () => {
 
         <div className="md:w-1/2">
           <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A] mb-4">
-            Education Management Information System (EMIS)
+            Education Institute Management System (EIMS)
           </h2>
           <p className="text-gray-700 mb-6">
             Streamline school operations with our all-in-one EMIS platform. Manage student records, attendance, grades, staff, and academic scheduling efficiently.

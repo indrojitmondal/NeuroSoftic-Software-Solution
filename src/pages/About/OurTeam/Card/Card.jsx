@@ -6,14 +6,14 @@ const Card = ({employee}) => {
     return (
         <div className='bg-[#458FCD] border border-[#458FCD] transform transition-transform duration-300 hover:scale-105  rounded-xl'>
         <img className='h-[300px]  w-full  rounded-t-xl' src={employee.Image} alt="Indrojit" />
-        <div className='p-4 text-white flex items-center justify-between '>
+        <div className='p-4 text-white flex items-center  justify-between '>
           <div>
           <h1 className='text-lg font-bold'>{employee.name}</h1>
          <p>{employee.position}</p>
        
          <div>
             {
-                employee.stack?.map((s,i)=>( <span> {s} {employee.stack.length-1!=i ? '|': '' }  
+                employee.stack?.map((s,i)=>( <span key={i}> {s} {employee.stack.length-1!=i ? '|': '' }  
                 </span>) )
             }
          </div>

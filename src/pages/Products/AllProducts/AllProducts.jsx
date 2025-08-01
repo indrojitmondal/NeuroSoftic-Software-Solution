@@ -38,7 +38,7 @@ const productsAll = [
   },
   {
     id: 5,
-    title: 'Education Management Information System (EMIS)',
+    title: 'Education Institute Management System (EIMS)',
     image: eimsImage,
     link: '/products/EMIS',
   },
