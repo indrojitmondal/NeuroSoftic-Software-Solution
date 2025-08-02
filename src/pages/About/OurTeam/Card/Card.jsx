@@ -8,7 +8,12 @@ const Card = ({employee}) => {
         <img className='h-[300px]  w-full  rounded-t-xl' src={employee.Image} alt="Indrojit" />
         <div className='p-4 text-white flex items-center  justify-between '>
           <div>
-          <h1 className='text-lg font-bold'>{employee.name}</h1>
+          <div className='flex justify-between items-center '>
+          <h1 className='text-lg font-bold'>{employee.name}</h1> 
+          <Link target='_blank' to={employee.linkedInLink}>
+           <FaLinkedin size={20}></FaLinkedin>
+          </Link>
+          </div>
          <p>{employee.position}</p>
        
          <div>
@@ -18,9 +23,7 @@ const Card = ({employee}) => {
             }
          </div>
           </div>
-          <Link target='_blank' to={employee.linkedInLink}>
-           <FaLinkedin size={30}></FaLinkedin>
-          </Link>
+          
         </div>
         
    </div>

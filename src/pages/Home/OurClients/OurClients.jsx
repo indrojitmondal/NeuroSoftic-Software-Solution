@@ -36,7 +36,8 @@ const OurClients = () => {
   ];
 
   return (
-    <div className=' py-10 '>
+    <div className=''>
+    <div className='mt-2 py-5'>
       <h1 className='text-4xl font-bold text-center'>
         <span className='text-[#1A66A1]'>Our</span>{' '}
         <span className='text-[#EB6243]'>Clients</span>
@@ -57,6 +58,7 @@ const OurClients = () => {
           ))}
         </Marquee>
       </div>
+    </div>
     </div>
   );
 };

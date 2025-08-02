@@ -1,3 +1,4 @@
+
 import React, { useEffect, useState } from 'react';
 import quoteImage from './Images/quo.png'
 import bgImage from './Images/bg.png'
@@ -26,7 +27,8 @@ const CustomerFeedback = () => {
         }
     ]
     return (
-        <div className='mt-5 w-[90%] mx-auto'>
+        <div className=''>
+            <div className=' w-[90%] mx-auto'>
             {/* <h1 className='text-[42px] text-center font-medium'>What Our Clients Say</h1> */}
             <h1 className='text-4xl font-bold text-center'>
                 <span className='text-[#1A66A1]'>What Our Clients</span>{' '}
@@ -34,11 +36,13 @@ const CustomerFeedback = () => {
             </h1>
             <div className='mt-[40px] '>
 
-                <motion.div
+
+               
+                    <div
                 
-                variants={!isMobile ? fadeIn('right', 0.5) : {}}
+                variants={fadeIn('right', 0.5)}
                 initial="hidden"
-                whileInView={!isMobile ? "show" : "hidden"}
+                whileInView={"show" }
                 viewport={{ once: false, amount: 0.7 }}
                 
                 className='bg-[#F2F4F6] grid grid-cols-1 gap-8 md:grid-cols-2 px-4'>
@@ -68,12 +72,23 @@ const CustomerFeedback = () => {
 
 
 
-                </motion.div>
+                </div>
+              
+                
+               
+               
+               
+            
+
+                
+
+
 
 
 
 
             </div>
+        </div>
         </div>
     );
 };

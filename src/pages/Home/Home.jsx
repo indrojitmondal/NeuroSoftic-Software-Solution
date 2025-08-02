@@ -10,6 +10,8 @@ import ServicesCategory from '../Services/ServicesCategory/ServicesCategory';
 import OurClients from './OurClients/OurClients';
 import CustomerFeedback from './CustomerFeedback/CustomerFeedback';
 import DevelopmentProcess from './DevelopmentProcess/DevelopmentProcess';
+import HeroSlider from './Hero/HeroSlider';
+import Products from './Products/Products';
 const Home = () => {
     return (
         <div> 
@@ -18,12 +20,14 @@ const Home = () => {
                 <title>Neurosoftic Software Solution</title>
             </Helmet>
              
-              <Hero></Hero>
+              {/* <Hero></Hero> */}
+              <HeroSlider></HeroSlider>
                <MissionVission></MissionVission>
               <AboutUs></AboutUs>
             
               <ServicesCategory></ServicesCategory>
-              <DevelopmentProcess></DevelopmentProcess>
+              <DevelopmentProcess></DevelopmentProcess> 
+              <Products></Products>
               <OurTechStack></OurTechStack>
               <OurClients></OurClients>
               <CustomerFeedback></CustomerFeedback> 

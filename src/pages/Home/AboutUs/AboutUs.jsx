@@ -6,11 +6,11 @@ const AboutUs = () => {
     <div className=" bg-gray-400">
       {/* <h2 className="text-4xl font-bold px-10 py-4">About Us</h2>
       */}
-      <h1 className='text-4xl font-bold px-10 py-4'> <span className='text-[#1A66A1]'>About</span> <span className='text-[#EB6243]'>Us</span> </h1>
+      <h1 className='text-4xl font-bold px-10 py-4'> <span className='text-[#1A66A1]'>About</span> <span className='text-[#EB6243]'>US</span> </h1>
              
       <div className="grid grid-cols-1 md:grid-cols-2">
         {/* Left - Text Section */}
-        <div className=" bg-[#009CCE] text-white  p-6 ">
+        <div className=" bg-[#1A578A] text-white  p-6 ">
           
            <h1 className='text-xl font-bold'>Neurosoftic Software Solution</h1>
           <p className="mb-4 text-sm md:text-base">

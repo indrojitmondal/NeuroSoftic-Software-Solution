@@ -90,18 +90,8 @@ const servicesAll = [
 ];
 
 const ExploreCategory = () => {
-  const [services, setServices] = useState(servicesAll.slice(0, 6));
-  const [expanded, setExpanded] = useState(false);
-
-  const handleToggle = () => {
-    if (expanded) {
-      setServices(servicesAll.slice(0, 6));
-      window.scrollTo({ top: 0 });
-    } else {
-      setServices(servicesAll);
-    }
-    setExpanded(!expanded);
-  };
+  const [services, setServices] = useState(servicesAll);
+  
 
   return (
     <div className="w-[90%] mx-auto py-5">
@@ -143,15 +133,7 @@ const ExploreCategory = () => {
         ))}
       </div>
 
-      {/* Toggle Button */}
-      <div className="text-center mt-4">
-        <button
-          onClick={handleToggle}
-          className="btn btn-primary border-0 bg-[#F25928]"
-        >
-          {expanded ? 'See Top Services' : 'More Services'}
-        </button>
-      </div>
+    
     </div>
   );
 };
