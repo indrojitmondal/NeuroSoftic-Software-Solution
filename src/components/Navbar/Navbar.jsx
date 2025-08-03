@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { Link, NavLink } from 'react-router';
 import { ArrowRight } from 'lucide-react';
@@ -12,7 +13,7 @@ const Navbar = () => {
   return (
     
     <div className='sticky top-0 z-50     bg-white '>
-       <nav className="w-full  mt-14 md:mt-10  p-0">
+       <nav className="w-full  mt-8 md:mt-10  p-0">
       <div className="flex items-center  justify-between w-10/12 mx-auto ">
         {/* Logo */}
        

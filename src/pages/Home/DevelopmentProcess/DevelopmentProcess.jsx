@@ -3,6 +3,7 @@ import one from './Images/1.webp'
 import two from './Images/2.webp'
 import three from './Images/3.webp'
 import four from './Images/4.webp'
+import bg from './Images/bg.jpg'
 const DevelopmentProcess = () => {
     const process=[
         {
@@ -30,10 +31,16 @@ const DevelopmentProcess = () => {
         }
     ]
     return (
-        <div className='bg-[#1A578A] py-10 text-white'>
+        <div 
+        style={{
+            backgroundImage: `url(${bg})`,
+            backgroundPosition: 'center',
+            backgroundSize: 'cover'
+        }} 
+         className=' py-10 '>
               
                <div className='text-center'>
-                <h1 className='text-4xl'>Software Development <span className='text-[#EB6243]'>Process</span></h1>
+                <h1 className='text-4xl text-[#513AF1]'>Software Development <span className='text-[#EB6243]'>Process</span></h1>
                 <p className='md:w-1/2 py-3 px-4 text-lg md:mx-auto'>Our software development process empowers teams to build projects from the ground up with streamlined efficiency, crystal-clear communication, and pinpoint accuracy</p>
                 </div>
 

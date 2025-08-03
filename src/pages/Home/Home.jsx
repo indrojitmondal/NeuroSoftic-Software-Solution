@@ -12,6 +12,7 @@ import CustomerFeedback from './CustomerFeedback/CustomerFeedback';
 import DevelopmentProcess from './DevelopmentProcess/DevelopmentProcess';
 import HeroSlider from './Hero/HeroSlider';
 import Products from './Products/Products';
+import Projects from '../Projects/Projects';
 const Home = () => {
     return (
         <div> 
@@ -29,6 +30,7 @@ const Home = () => {
               <DevelopmentProcess></DevelopmentProcess> 
               <Products></Products>
               <OurTechStack></OurTechStack>
+              <Projects></Projects>
               <OurClients></OurClients>
               <CustomerFeedback></CustomerFeedback> 
              

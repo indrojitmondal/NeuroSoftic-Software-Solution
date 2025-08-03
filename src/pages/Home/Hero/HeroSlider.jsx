@@ -93,7 +93,7 @@ const HeroSlider = () => {
                             <p className="text-sm sm:text-base md:text-3xl">
                                 {slide.subtitle}
                             </p>
-                            <p className="text-center">{slide.description} </p>
+                            <p className="">{slide.description} </p>
                             <Link
                                 to="/contact"
                                 className="inline-block bg-[#F15C2B] hover:bg-[#e4501c] text-white px-5 py-2 sm:px-6 sm:py-3 rounded-full text-xs sm:text-sm md:text-xl font-semibold transition duration-300"

@@ -31,6 +31,9 @@ import LMS from "../pages/Products/ProductLists/LMS/LMS";
 import CRM from "../pages/Products/ProductLists/CRM/CRM";
 import HMS from "../pages/Products/ProductLists/HMS/HMS";
 import RMS from "../pages/Products/ProductLists/RMS/RMS";
+import ReadyECommerce from "../pages/Products/ReadyProducts/ECommerce/ReadyECommerce";
+import NewsPaper from "../pages/Products/ReadyProducts/NewsPaper/NewsPaper";
+import CourierWebsite from "../pages/Products/ReadyProducts/Curier/CourierWebsite";
 
 export const router = createBrowserRouter([
     {
@@ -150,6 +153,19 @@ export const router = createBrowserRouter([
         {
           path: '/services/networking',
           element : <Networking></Networking>
+        },
+        {
+          path: '/ready-products/e-commerce',
+         
+          element: <ReadyECommerce></ReadyECommerce>
+        },
+        {
+          path: '/ready-products/newspaper',
+          element: <NewsPaper></NewsPaper>
+        },
+        {
+          path: '/ready-products/courier-websites',
+          element: <CourierWebsite></CourierWebsite>
         }
 
       ]

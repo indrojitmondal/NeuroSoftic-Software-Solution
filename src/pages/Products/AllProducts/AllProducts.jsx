@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import erpImage from './Images/erp.jpg'
 import hrmImage from './Images/hrm.png'
 import eCommerceImage from './Images/ecommerce.jpg'
@@ -71,8 +71,16 @@ const productsAll = [
 
 const AllProducts = () => {
   const [products, setProducts] = useState(productsAll);
-  
-
+ 
+  const navigate = useNavigate();
+  const handleExplore =(link)=>{
+    console.log(link);
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+    navigate(link);
+    }
 
   return (
     <div className="w-[90%] mx-auto py-5">
@@ -95,14 +103,14 @@ const AllProducts = () => {
             <div className="p-5 flex flex-col items-center text-center">
               <div>
                 <Link
-                  to={service.link}
+                  onClick={()=>handleExplore(service.link)}
                   className="text-xl flex items-center gap-2 hover:underline text-[#2F88A7] font-semibold hover:text-[#EB6243] mb-4"
                 >
                   {service.title}
                 </Link>
 
                 <Link
-                  to={service.link}
+                  onClick={()=>handleExplore(service.link)}
                   className="inline-flex gap-4 items-center bg-[#2F88A7] text-white px-4 py-1 rounded-full hover:bg-[#EB6243] transition"
                 >
                   Explore

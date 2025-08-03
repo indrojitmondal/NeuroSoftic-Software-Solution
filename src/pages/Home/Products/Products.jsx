@@ -9,9 +9,11 @@ import crmImage from './Images/crm.jpg'
 import hotelImage from './Images/hotel.jpg'
 import resImage from './Images/res.jpg'
 import { FaLocationArrow } from 'react-icons/fa';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 
 const Products = () => {
+
+  const navigate = useNavigate();
     const products = [
         {
           id: 1,
@@ -50,8 +52,20 @@ const Products = () => {
           link: '/products/LMS',
         }
       ];
-      const handleExplore =()=>{
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+      const handleExplore =(link)=>{
+      console.log(link);
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+      });
+      navigate(link);
+      }
+      const handelMoreProduct = ()=>{
+        navigate('/products');
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        })
       }
     return (
 
@@ -79,15 +93,15 @@ const Products = () => {
                  <div className="p-5 flex flex-col items-center text-center">
                    <div>
                      <Link 
-                       onClick={()=>handleExplore}
-                       to={service.link}
+                       onClick={()=>handleExplore(service.link)}
+                       
                        className="text-xl flex items-center gap-2 hover:underline text-[#2F88A7] font-semibold hover:text-[#EB6243] mb-4"
                      >
                        {service.title}
                      </Link>
      
                      <Link
-                       to={service.link}
+                       onClick={()=>handleExplore(service.link)}
                        className="inline-flex gap-4 items-center bg-[#2F88A7] text-white px-4 py-1 rounded-full hover:bg-[#EB6243] transition"
                      >
                        Explore
@@ -104,10 +118,11 @@ const Products = () => {
           
             </div> 
 
-            <div className='text-center mt-2'>
-                <Link to={'/products'} className='text-xl rounded-2xl hover:bg-[#3998B6] bg-[#EB6243] text-white px-4 py-2'>More Products</Link>
+            <div className='text-center pb-5 '>
+                <Link onClick={handelMoreProduct} className='text-lg rounded-2xl  bg-[#EB6243] text-white px-4 py-2'>More Products
+                </Link>
             </div>
-            <div className="divider"></div>
+           
         </div>
     );
 };

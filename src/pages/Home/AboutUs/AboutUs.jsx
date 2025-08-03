@@ -3,7 +3,7 @@ import rightImage from './right.jpg';
 
 const AboutUs = () => {
   return (
-    <div className=" bg-gray-400">
+    <div className=" ">
       {/* <h2 className="text-4xl font-bold px-10 py-4">About Us</h2>
       */}
       <h1 className='text-4xl font-bold px-10 py-4'> <span className='text-[#1A66A1]'>About</span> <span className='text-[#EB6243]'>US</span> </h1>

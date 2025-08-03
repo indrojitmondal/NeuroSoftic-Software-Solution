@@ -190,200 +190,87 @@ const demoData = [
   },
 ];
 
+import eCommerceImage from '../AllProducts/Images/ecommerce.jpg'
+import newspaperImage from '../ReadyProducts/NewsPaper/Images/news.jpg'
+import courierImage from '../ReadyProducts/Curier/Images/curier.jpg'
+import { Link, useNavigate } from "react-router";
+import { FaLocationArrow } from "react-icons/fa";
+import { FaArrowTrendUp } from "react-icons/fa6";
+
+const products = [
+  
+  {
+    id: 1,
+    title: 'E-commerce',
+    image: eCommerceImage,
+    link: '/ready-products/e-commerce',
+  },
+  {
+    id: 2,
+    title: 'NewsPaper',
+    image:  newspaperImage,
+    link: '/ready-products/newspaper',
+  },
+  
+  {
+    id: 3,
+    title: 'Courier Website',
+    image:  courierImage,
+    link: '/ready-products/courier-websites',
+  }
+];
 const ReadyProducts = () => {
+  const navigate = useNavigate();
+  const handleExplore =(link)=>{
+   // console.log(link);
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+    navigate(link);
+    }
   return (
-    <div className="max-w-7xl mx-auto p-8 bg-gradient-to-tr from-indigo-50 to-white min-h-screen">
-      <h1 className="text-4xl font-extrabold text-center mb-12 text-indigo-900 tracking-wide drop-shadow-md">
-        Ready Product Demos & Credentials
-      </h1>
+    <div className="w-[90%] mx-auto">
+           <h1 className="text-3xl text-center  font-bold "> <span className='text-[#126EAA]'>Our</span>  <span className='text-[#EB6243]'> Ready Products</span></h1>
 
-      <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
-        {demoData.map((category, idx) => (
+           <div className="grid mt-7 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {products?.map((service, index) => (
           <div
-            key={idx}
-            className="bg-white rounded-xl shadow-lg border border-indigo-200 hover:shadow-2xl transition-shadow duration-300 p-6 flex flex-col"
+            key={index}
+            className="relative group bg-white rounded-2xl shadow hover:shadow-lg transition duration-300 overflow-hidden"
           >
-            <h2 className="text-2xl font-bold text-indigo-700 mb-4 border-b border-indigo-300 pb-2 flex items-center gap-3">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                className="h-6 w-6 text-indigo-500"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={2}
-              >
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-3-3v6m-6 3a9 9 0 1118 0 9 9 0 01-18 0z" />
-              </svg>
-              {category.category}
-            </h2>
+            {/* Image with aspect ratio */}
+            <div className="relative hover:text-[#FFC107] block w-full aspect-[4/3] overflow-hidden">
+              <img
+                src={service.image}
+                alt={service.title}
+                className="w-full h-full object-cover transform group-hover:scale-110 transition duration-500 ease-in-out"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+            </div>
 
-            {category.demos && category.demos.length > 0 && (
-              <section className="mb-5">
-                <h3 className="font-semibold text-indigo-600 mb-2">Demo Links:</h3>
-                <div className="max-h-36 overflow-y-auto pr-2 space-y-1">
-                  {category.demos.map((link, i) => (
-                    <a
-                      key={i}
-                      href={link}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="block text-blue-700 hover:underline break-words truncate"
-                      title={link}
-                    >
-                      {link}
-                    </a>
-                  ))}
-                </div>
-              </section>
-            )}
-
-            {category.demo && (
-              <section className="mb-5">
-                <h3 className="font-semibold text-indigo-600 mb-1">Demo Link:</h3>
-                <a
-                  href={category.demo}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-blue-700 hover:underline break-words"
-                  title={category.demo}
+            <div className="p-5 flex flex-col items-center text-center">
+              <div>
+                <Link
+                  onClick={()=>handleExplore(service.link)}
+                  className="text-xl flex items-center gap-2 hover:underline text-[#2F88A7] font-semibold hover:text-[#EB6243] mb-3"
                 >
-                  {category.demo}
-                </a>
-              </section>
-            )}
+                  {service.title}
+                </Link>
 
-            {category.landingPage && (
-              <section className="mb-5">
-                <h3 className="font-semibold text-indigo-600 mb-1">Landing Page Demo:</h3>
-                <a
-                  href={category.landingPage}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-blue-700 hover:underline break-words"
-                  title={category.landingPage}
+                <Link
+                  onClick={()=>handleExplore(service.link)}
+                  className="inline-flex gap-4 items-center bg-[#2F88A7] text-white px-4 py-1 rounded-full hover:bg-[#EB6243] transition"
                 >
-                  {category.landingPage}
-                </a>
-              </section>
-            )}
-
-            {category.appDemo && (
-              <section className="mb-5">
-                <h3 className="font-semibold text-indigo-600 mb-1">App Demo:</h3>
-                <a
-                  href={category.appDemo}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-blue-700 hover:underline break-words"
-                  title={category.appDemo}
-                >
-                  {category.appDemo}
-                </a>
-              </section>
-            )}
-
-            {category.appDemos && category.appDemos.length > 0 && (
-              <section className="mb-5">
-                <h3 className="font-semibold text-indigo-600 mb-2">App Demo Links:</h3>
-                <div className="max-h-24 overflow-y-auto pr-2 space-y-1">
-                  {category.appDemos.map((link, i) => (
-                    <a
-                      key={i}
-                      href={link}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="block text-blue-700 hover:underline break-words truncate"
-                      title={link}
-                    >
-                      {link}
-                    </a>
-                  ))}
-                </div>
-              </section>
-            )}
-
-            {category.loginLink && (
-              <section className="mb-5">
-                <h3 className="font-semibold text-indigo-600 mb-1">Login Link:</h3>
-                <a
-                  href={category.loginLink}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-blue-700 hover:underline break-words"
-                  title={category.loginLink}
-                >
-                  {category.loginLink}
-                </a>
-              </section>
-            )}
-
-            {category.adminLogin && (
-              <section className="mb-5">
-                <h3 className="font-semibold text-indigo-600 mb-1">Admin Login Link:</h3>
-                <a
-                  href={category.adminLogin}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-blue-700 hover:underline break-words"
-                  title={category.adminLogin}
-                >
-                  {category.adminLogin}
-                </a>
-              </section>
-            )}
-
-            {category.extraLinks && (
-              <section className="mb-5">
-                <h3 className="font-semibold text-indigo-600 mb-2">Additional Links:</h3>
-                <div className="space-y-2 text-gray-700 text-sm">
-                  {category.extraLinks.map((link, i) => (
-                    <p key={i}>
-                      <strong>{link.label}:</strong>{" "}
-                      <a
-                        href={link.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-blue-700 hover:underline break-words"
-                        title={link.url}
-                      >
-                        {link.url}
-                      </a>
-                      {link.admissionId && (
-                        <span className="ml-2 inline-block bg-indigo-100 text-indigo-800 rounded px-2 py-0.5 font-mono text-xs">
-                          Admission ID: {link.admissionId}
-                        </span>
-                      )}
-                    </p>
-                  ))}
-                </div>
-              </section>
-            )}
-
-            {category.credentials && (
-              <section className="mt-auto pt-4 border-t border-indigo-300">
-                <h3 className="font-semibold text-indigo-600 mb-3">Credentials</h3>
-                <ul className="space-y-3">
-                  {category.credentials.map(({ user, pass, role }, i) => (
-                    <li
-                      key={i}
-                      className="flex justify-between items-center bg-indigo-50 border border-indigo-200 rounded-md p-3 font-mono text-sm"
-                      title={`${role || "User"} credentials`}
-                    >
-                      <span className="text-indigo-900 font-semibold">
-                        {role ? `${role} User:` : "User:"}{" "}
-                        <span className="text-indigo-700 break-all">{user}</span>
-                      </span>
-                      <span className="bg-indigo-200 text-indigo-900 rounded px-2 py-0.5 font-semibold select-all">
-                        {pass}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )}
+                  View Demos
+                  <FaLocationArrow />
+                </Link>
+              </div>
+            </div>
           </div>
         ))}
-      </div>
+      </div>    
+   
     </div>
   );
 };

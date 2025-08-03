@@ -220,7 +220,7 @@ const OurTechStack = () => {
           {stacks.map((s, i) => (
             <Link
               onClick={() => handleStack(s)}
-              className={`text-xl border border-gray-300 rounded-2xl px-4 py-2 transition font-semibold ${
+              className={`text-base md:text-xl border border-gray-300 rounded-2xl px-4 py-2 transition font-semibold ${
                 selectedStack === s ? 'text-[#EB6243]' : ''
               }`}
               key={i}

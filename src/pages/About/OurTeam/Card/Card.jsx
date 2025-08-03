@@ -6,13 +6,11 @@ const Card = ({employee}) => {
     return (
         <div className='bg-[#458FCD] border border-[#458FCD] transform transition-transform duration-300  hover:scale-105 rounded-xl'>
         <img className='h-[300px]  w-full  rounded-t-xl' src={employee.Image} alt="Indrojit" />
-        <div className='p-4 text-white flex items-center  justify-between '>
+        <div className='p-4 text-white flex   justify-between '>
           <div>
           <div className='flex justify-between items-center '>
           <h1 className='text-lg font-bold'>{employee.name}</h1> 
-          <Link target='_blank' to={employee.linkedInLink}>
-           <FaLinkedin size={20}></FaLinkedin>
-          </Link>
+          
           </div>
          <p>{employee.position}</p>
        
@@ -22,6 +20,11 @@ const Card = ({employee}) => {
                 </span>) )
             }
          </div>
+          </div>
+          <div>
+          <Link target='_blank' to={employee.linkedInLink}>
+           <FaLinkedin size={20}></FaLinkedin>
+          </Link>
           </div>
           
         </div>
