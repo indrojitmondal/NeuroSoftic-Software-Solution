@@ -2,7 +2,7 @@ import React from 'react';
 import './mission.css'
 const MissionVission = () => {
     return (
-        <div className=' mission-item text-black  py-10   bg-fixed bg-cover  flex items-center'>
+        <div className=' mission-item text-white py-10   bg-fixed bg-cover  flex items-center'>
 
 
             <div className="max-w-7xl  mx-auto px-4 grid grid-cols-1 md:grid-cols-2  gap-8 text-center">

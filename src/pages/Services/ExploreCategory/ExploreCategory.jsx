@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import webImage from './images/web.jpg';
 import mobileAppImage from './images/mobileApps.jpg';
 import apiImage from './images/api.jpg';
@@ -91,8 +91,14 @@ const servicesAll = [
 
 const ExploreCategory = () => {
   const [services, setServices] = useState(servicesAll);
-  
-
+  const navigate = useNavigate();
+  const handleExplore = (link)=>{
+      navigate(link);
+      window.scrollTo({
+        top: 0,
+        behavior: 'auto'
+      })
+  }
   return (
     <div className="w-[90%] mx-auto py-5">
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -113,15 +119,15 @@ const ExploreCategory = () => {
 
             <div className="p-5 flex flex-col items-center text-center">
               <div>
-                <Link
-                  to={service.link}
+                <Link onClick={()=>handleExplore(service.link)}
+                  
                   className="text-xl flex items-center gap-2 hover:underline text-[#2F88A7] font-semibold hover:text-[#EB6243] mb-4"
                 >
                   {service.title}
                 </Link>
 
                 <Link
-                  to={service.link}
+                  onClick={()=>handleExplore(service.link)}
                   className="inline-flex gap-4 items-center bg-[#2F88A7] text-white px-4 py-1 rounded-full hover:bg-[#EB6243] transition"
                 >
                   Explore

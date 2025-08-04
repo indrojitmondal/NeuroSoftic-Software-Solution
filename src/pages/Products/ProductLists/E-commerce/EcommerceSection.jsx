@@ -2,10 +2,19 @@ import React, { useState } from 'react';
 import ecommerceImage from './Images/ecommerce.jpg'; // Update this path to your image
 import { FaCheckCircle } from 'react-icons/fa';
 import BookNowModal from '../../../../components/BookNowModal/BookNowModal';
+import { Link, useNavigate } from 'react-router';
 
 const EcommerceSection = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
-
+  const navigate = useNavigate();
+  const handleDemo = ()=>{
+     navigate('/ready-products/e-commerce');
+  
+     window.scrollTo({
+      top: 0,
+      behavior: 'auto'
+     })
+  }
   return (
     <section className="bg-gray-50 py-16 px-4 md:px-12 relative">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
@@ -35,12 +44,12 @@ const EcommerceSection = () => {
             ))}
           </ul>
 
-          <button
-            onClick={() => setIsModalOpen(true)}
+          <Link
+            onClick={() => handleDemo()}
             className="bg-[#E86441] hover:bg-[#4766C5] text-white px-6 py-3 rounded-full transition duration-300"
           >
             Get a Demo
-          </button>
+          </Link>
         </div>
       </div>
 

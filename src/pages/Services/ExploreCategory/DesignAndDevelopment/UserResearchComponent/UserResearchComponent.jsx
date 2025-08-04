@@ -1,4 +1,4 @@
-import researchImage from './Images/uiUx.jpg'; // Replace with actual image path
+import researchImage from './Images/ui2.jpg'; // Replace with actual image path
 
 const UserResearchComponent = () => {
   return (

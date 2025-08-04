@@ -204,87 +204,93 @@ import { FaLocationArrow } from "react-icons/fa";
 import { FaArrowTrendUp } from "react-icons/fa6";
 import MoreReadyProductsButton from "./components/MoreReadyProductsButton";
 import Demos from "./components/Demos";
-
+import courseImage from '../AllProducts/Images/courseSelling.png'
 const productsAll = [
-  
   {
     id: 1,
-    title: 'E-commerce',
-    image: eCommerceImage,
-    link: '/ready-products/e-commerce',
+    title: 'Portfolio, Corporate & Booking Websites',
+    image: portfolioImage ,
+    link: '/ready-products/portfolio-websites'
   },
+  // {
+  //   id: 2,
+  //   title: 'E-commerce',
+  //   image: eCommerceImage,
+  //   link: '/ready-products/e-commerce',
+  // },
   {
-    id: 2,
+    id: 3,
     title: 'NewsPaper',
     image:  newspaperImage,
     link: '/ready-products/newspaper',
   },
   
   {
-    id: 3,
+    id: 4,
     title: 'Courier Website',
     image:  courierImage,
     link: '/ready-products/courier-websites',
   },
-  {
-    id: 4,
-    title: 'POS Software',
-    image: posImage,
-    link: '/ready-products/pos-software'
+  // {
+  //   id: 5,
+  //   title: 'POS Software',
+  //   image: posImage,
+  //   link: '/ready-products/pos-software'
 
-  },
-  {
-    id: 5,
-    title: 'School Management Software',
-    image: schoolImage,
-    link: '/ready-products/school-software'
+  // },
+  // {
+  //   id: 6,
+  //   title: 'School Management Software',
+  //   image: schoolImage,
+  //   link: '/ready-products/school-software'
 
-  },
+  // },
   {
-    id: 6,
+    id: 7,
     title: 'NGO Websites',
     image: ngoImage ,
     link: '/ready-products/ngo-websites'
   }
   ,
-  {
-    id: 8,
-    title: 'Portfolio, Corporate & Booking Websites',
-    image: portfolioImage ,
-    link: '/ready-products/portfolio-websites'
-  },
+ 
+  // {
+  //   id: 8,
+  //   title: 'ERP & CRP Projects',
+  //   image: erpImage,
+  //   link: '/ready-products/erp-crp'
+  // },
   {
     id: 9,
-    title: 'ERP & CRP Projects',
-    image: erpImage,
-    link: '/ready-products/erp-crp'
-  },
-  {
-    id: 10,
     title: 'Diagnostic & Pharmacy Software',
     image: diagImage,
     link: '/ready-products/diagnostic-pharmacy'
+  },
+  {
+    id: 12,
+    title: 'Online Course Selling',
+    image: courseImage,
+    link: '/ready-products/course-selling'
   }
 ];
 const ReadyProducts = () => {
   const location = useLocation();
   const [more, setMore]=useState(false);
   const [products, setProducts]=useState(productsAll);
-  useEffect(()=>{
-     const x=()=>{
-      if(location.pathname.includes('/products')){
-        setMore(true);
-        setProducts(productsAll.slice(0,6));
-      }
-     }
-     x();
-  },[])
+  // useEffect(()=>{
+  //    const x=()=>{
+  //     if(location.pathname.includes('/products')){
+  //       setMore(true);
+  //       setProducts(productsAll.slice(0,6));
+  //     }
+  //    }
+  //    x();
+  // },[])
   const navigate = useNavigate();
   const handleExplore =(link)=>{
    // console.log(link);
       window.scrollTo({
         top: 0,
-        behavior: 'smooth'
+        behavior: 'auto'
     });
     navigate(link);
     }
@@ -306,13 +312,13 @@ const ReadyProducts = () => {
 
            } */}
 
-    {
+    {/* {
       !all &&
       <div className='text-center my-6 '>
       <Link onClick={()=>handleMore()}  className='text-lg rounded-2xl  bg-[#EB6243] text-white px-4 py-2'>More Ready Products
       </Link>
   </div>
-    }
+    } */}
           
 
          

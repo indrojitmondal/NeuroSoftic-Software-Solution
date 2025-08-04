@@ -18,11 +18,11 @@ const CustomerFeedback = () => {
   }, []);
     const feedbacks = [
         {
-            status: 'I needed a complete automation system for visa application processing along with a full management and accounting solution. The team delivered exactly what I needed using Python Selenium for automation and built the full system with Next.js and Node.js. Everything works smoothly — I’m truly satisfied with their work.',
+            status: 'I needed a complete automation system for visa application processing along with a full management and accounting solution. The team delivered exactly what I needed using Python Selenium for automation and built the full system with Next.js and Node.js. Everything works autoly — I’m truly satisfied with their work.',
             author: 'Farhan Ahmed Rakib'
         },
         {
-            status: 'I needed a fast, user-friendly, and scalable e-commerce platform. The team built the entire system using the MERN stack, and the result was beyond impressive. From dynamic product listings and secure user authentication to smooth checkout and order management — everything was perfectly implemented. The site performs flawlessly across devices. I’m really happy with their professionalism and technical skills.',
+            status: 'I needed a fast, user-friendly, and scalable e-commerce platform. The team built the entire system using the MERN stack, and the result was beyond impressive. From dynamic product listings and secure user authentication to auto checkout and order management — everything was perfectly implemented. The site performs flawlessly across devices. I’m really happy with their professionalism and technical skills.',
             author: 'Arefin Mahmud Tanim'
         }
     ]
@@ -48,10 +48,19 @@ const CustomerFeedback = () => {
                             <div key={index} className='py-10'>
                                 <img src={quoteImage} className='w-10 h-10' alt="quote" />
                                 <p className='pl-8 text-lg md:h-[180px]'> {fd.status} </p>
-                                < div >
-                                    <h1 className='text-xl py-4 font-bold text-right'>- {fd.author}</h1>
+                               <div className='flex justify-end'>
+                               < div 
+                                className='w-fit text-right'
+                                 style={{
+                                    backgroundImage: `url(${bgImage})`,
+                                    backgroundPosition: 'center',
+                                    backgroundSize: 'cover'
+
+                                }} >
+                                    <h1 className='text-xl py-4 font-bold text-right px-8'>- {fd.author}</h1>
 
                                 </div>
+                               </div>
 
                             </div>
                         ))

@@ -10,7 +10,7 @@ const PerformanceTesting = () => {
             Performance & Load Testing Services
           </h2>
           <p className="text-gray-700 text-lg">
-            We simulate real-world traffic and monitor bottlenecks to ensure your application scales smoothly.
+            We simulate real-world traffic and monitor bottlenecks to ensure your application scales autoly.
           </p>
           <ul className="list-disc list-inside text-gray-600 space-y-2">
             <li>Stress testing with JMeter & Gatling</li>
@@ -29,7 +29,7 @@ const PerformanceTesting = () => {
             Performance & Load Testing Services
           </h2>
           <p className="text-gray-700 text-lg">
-            We simulate real-world traffic and monitor bottlenecks to ensure your application scales smoothly.
+            We simulate real-world traffic and monitor bottlenecks to ensure your application scales autoly.
           </p>
           <ul className="list-disc list-inside text-gray-600 space-y-2">
             <li>Stress testing with JMeter & Gatling</li>

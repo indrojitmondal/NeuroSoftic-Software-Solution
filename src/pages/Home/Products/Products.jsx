@@ -56,7 +56,7 @@ const Products = () => {
       console.log(link);
         window.scrollTo({
           top: 0,
-          behavior: 'smooth'
+          behavior: 'auto'
       });
       navigate(link);
       }
@@ -64,7 +64,7 @@ const Products = () => {
         navigate('/products');
         window.scrollTo({
           top: 0,
-          behavior: 'smooth'
+          behavior: 'auto'
         })
       }
     return (

@@ -19,7 +19,7 @@ const hmsFeatures = [
     icon: <FaConciergeBell className="text-[#E86441] text-3xl" />,
     title: 'Front Desk & Check-in/Check-out',
     description:
-      'Streamline guest check-ins and check-outs for a smooth front desk operation.',
+      'Streamline guest check-ins and check-outs for a auto front desk operation.',
   },
   {
     icon: <FaBroom className="text-[#E86441] text-3xl" />,

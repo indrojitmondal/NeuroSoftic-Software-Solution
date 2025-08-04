@@ -10,7 +10,7 @@ const MobileQA = () => {
             Mobile App QA & Device Testing
           </h2>
           <p className="text-gray-700 text-lg">
-            Ensure smooth performance and compatibility across Android devices with detailed QA strategies.
+            Ensure auto performance and compatibility across Android devices with detailed QA strategies.
           </p>
           <ul className="list-disc list-inside text-gray-600 space-y-2">
             <li>UI/UX testing on multiple screen sizes</li>

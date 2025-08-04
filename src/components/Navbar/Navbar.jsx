@@ -11,7 +11,7 @@ const Navbar = () => {
     setMenuOpen(false);
     window.scrollTo({
       top: 0,
-      behavior: 'smooth'
+      behavior: 'auto'
     })
   };
   const Lists = [
@@ -25,18 +25,18 @@ const Navbar = () => {
    const handlePage=()=>{
       window.scrollTo({
         top: 0,
-        behavior: 'smooth'
+        behavior: 'auto'
       })
    }
   return (
 
     <div className='sticky top-0 z-50     bg-white '>
-      <nav className="w-full  mt-8 md:mt-10  p-0">
+      <nav className="w-full  mt-8   p-0">
         <div className="flex items-center  justify-between w-10/12 mx-auto ">
           {/* Logo */}
 
           <Link to={'/'}>
-            <img src="/logo.png" alt="logo" className="w-28  h-20" />
+            <img src="/logo.png" alt="logo" className="w-28 h-20" />
           </Link>
 
 

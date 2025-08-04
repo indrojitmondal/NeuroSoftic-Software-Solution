@@ -42,6 +42,8 @@ import {
   SiMqtt,
   SiPuppeteer,
   SiNumpy,
+  SiGoland,
+  SiGo,
 } from 'react-icons/si';
 import { DiJqueryLogo, DiMsqlServer } from 'react-icons/di';
 import { TbBrandCSharp } from 'react-icons/tb';
@@ -129,6 +131,7 @@ const OurTechStack = () => {
         { name: 'SQLAlchemy', icon: <SiSqlalchemy size={60} className="text-[#778877]" /> },
         { name: 'DJango ORM', icon: <SiDjango size={60} className="text-[#778877]" /> },
         { name: 'Type ORM', icon: <SiTypeorm size={60} className="text-[#778877]" /> },
+        { name: 'Golang', icon: <SiGo size={60} className="text-[#31648C]" /> },
         {
           name: 'PyMongo',
           icon: (

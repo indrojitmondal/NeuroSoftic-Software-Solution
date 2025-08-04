@@ -41,6 +41,9 @@ import AllReadyProducts from "../pages/AllReadyProducts/AllReadyProducts";
 import ReadyPortfolioWebsites from "../pages/Products/ReadyProducts/PortfolioWebsites/ReadyPortfolioWebsites";
 import ERPAndCRP from "../pages/Products/ReadyProducts/ERPAndCRP/ERPAndCRP";
 import DiagnosticAndPharmacy from "../pages/Products/ReadyProducts/DiagnosticAndPharmacy/DiagnosticAndPharmacy";
+import ReadyERP from "../pages/Products/ReadyProducts/ReadyERP/ReadyERP";
+import ReadyCRM from "../pages/Products/ReadyProducts/ReadyCRM/ReadyCRM";
+import CourseSelling from "../pages/Products/ReadyProducts/CourseSelling/CourseSelling";
 
 export const router = createBrowserRouter([
     {
@@ -201,6 +204,19 @@ export const router = createBrowserRouter([
         {
           path: '/ready-products/diagnostic-pharmacy',
           element: <DiagnosticAndPharmacy></DiagnosticAndPharmacy>
+        },
+        {
+          path: '/ready-products/erp',
+          element: <ReadyERP></ReadyERP>
+        },
+        {
+          path: '/ready-products/crm',
+          element: <ReadyCRM></ReadyCRM>
+        },
+        {
+          path: '/ready-products/course-selling',
+          element: <CourseSelling></CourseSelling>
+
         }
 
       ]

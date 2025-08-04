@@ -11,7 +11,7 @@ import { Link } from 'react-router';
 const products = [
     {
         title: 'Modern B2C E-Commerce Storefron',
-        description: 'A responsive and user-friendly online store for seamless shopping and smooth customer experience.',
+        description: 'A responsive and user-friendly online store for seamless shopping and auto customer experience.',
         image: one,
         link: 'https://ecom1.creativedesign.com.bd/'
     },
@@ -97,7 +97,7 @@ const ReadyECommerce = () => {
         ))}
              </div>
             </div>
-        
+           
         </div>
     );
 };

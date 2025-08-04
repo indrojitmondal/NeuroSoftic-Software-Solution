@@ -7,7 +7,7 @@ const MoreReadyProductsButton = () => {
         navigate('/readyProducts');
         // window.scrollTo({
         //     top: 0,
-        //     behavior: 'smooth'
+        //     behavior: 'auto'
         // })
     }
     return (

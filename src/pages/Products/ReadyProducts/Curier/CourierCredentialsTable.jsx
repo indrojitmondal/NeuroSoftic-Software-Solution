@@ -14,7 +14,7 @@ const CourierCredentialsTable = () => {
     <div className="">
       <div className="flex mt-4 items-center gap-3">
         <h1 className="text-xl font-semibold">CREDENTIALS</h1>
-        <button className="text-3xl font-bold" onClick={toggleMenu}>
+        <button className="text-3xl border border-gray-400 rounded-md px-2   font-bold" onClick={toggleMenu}>
           {isOpen ? "-" : "+"}
         </button>
       </div>

@@ -10,9 +10,9 @@ const AboutUs = () => {
              
       <div className="grid grid-cols-1 md:grid-cols-2">
         {/* Left - Text Section */}
-        <div className=" bg-[#1A578A] text-white  p-6 ">
+        <div className="  text-black  pl-10 pr-5 ">
           
-           <h1 className='text-xl font-bold'>Neurosoftic Software Solution</h1>
+           <h1 className='text-2xl pb-3 '>Neurosoftic Software Solution</h1>
           <p className="mb-4 text-sm md:text-base">
           At our core, we are a team of passionate developers, designers, and strategists dedicated to building intelligent digital solutions. From Website & Software Development to cutting-edge Mobile Applications, we specialize in crafting custom solutions that solve real-world problems. Our expertise spans API Integration & Development, AI, Machine Learning & Web Scraping, and seamless Portfolio Website creation to help individuals and businesses showcase their identity online.
           </p>
@@ -29,7 +29,7 @@ const AboutUs = () => {
           <img
             src={rightImage}
             alt="about us"
-            className="w-full h-full object-cover "
+            className="w-full h-fit  "
           />
         </div>
       </div>

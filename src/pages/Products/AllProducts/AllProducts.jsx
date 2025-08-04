@@ -77,7 +77,7 @@ const AllProducts = () => {
     console.log(link);
       window.scrollTo({
         top: 0,
-        behavior: 'smooth'
+        behavior: 'auto'
     });
     navigate(link);
     }
