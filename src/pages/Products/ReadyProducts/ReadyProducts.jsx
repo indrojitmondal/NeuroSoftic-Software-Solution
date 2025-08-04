@@ -288,6 +288,11 @@ const ReadyProducts = () => {
     });
     navigate(link);
     }
+    const [all, setAllStatus]=useState(false);
+    const handleMore=()=>{
+      setProducts(productsAll);
+      setAllStatus(true);
+    }
   return (
     <div className="w-[90%] mx-auto">
            {/* <h1 className="text-3xl text-center  font-bold "> <span className='text-[#126EAA]'>Our</span>  <span className='text-[#EB6243]'> Ready Products</span></h1> */}
@@ -296,10 +301,18 @@ const ReadyProducts = () => {
            <Demos products={products}></Demos>
 
 
-           {
+           {/* {
             more && <MoreReadyProductsButton></MoreReadyProductsButton>
 
-           }
+           } */}
+
+    {
+      !all &&
+      <div className='text-center my-6 '>
+      <Link onClick={()=>handleMore()}  className='text-lg rounded-2xl  bg-[#EB6243] text-white px-4 py-2'>More Ready Products
+      </Link>
+  </div>
+    }
           
 
          

@@ -1,4 +1,7 @@
 
 .mission-item{
-    background-image: url('./mission.png');
+    background-image: url('./bg4.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
 }

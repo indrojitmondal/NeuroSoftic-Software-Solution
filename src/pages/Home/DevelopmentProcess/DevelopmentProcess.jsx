@@ -49,7 +49,7 @@ const DevelopmentProcess = () => {
                     {
                         process.map((p,i)=>( 
                         <div className='flex flex-col' key={i}>
-                            <img className='h-40 w-40' src={p.image} alt={p.title} />
+                            <img className='h-20 w-20 md:h-40 md:w-40' src={p.image} alt={p.title} />
                             <h2 className='text-xl text-left md:text-2xl font-bold'>{p.title}</h2>
                             <p className='md:text-lg  py-3'>{p.description}</p>
                          </div>))
