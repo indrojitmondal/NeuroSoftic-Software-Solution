@@ -44,6 +44,8 @@ import DiagnosticAndPharmacy from "../pages/Products/ReadyProducts/DiagnosticAnd
 import ReadyERP from "../pages/Products/ReadyProducts/ReadyERP/ReadyERP";
 import ReadyCRM from "../pages/Products/ReadyProducts/ReadyCRM/ReadyCRM";
 import CourseSelling from "../pages/Products/ReadyProducts/CourseSelling/CourseSelling";
+import Diagnostic from "../pages/Products/ReadyProducts/Diagnostic/Diagnostic";
+import Pharmacy from "../pages/Products/ReadyProducts/Pharmacy/Pharmacy";
 
 export const router = createBrowserRouter([
     {
@@ -217,6 +219,14 @@ export const router = createBrowserRouter([
           path: '/ready-products/course-selling',
           element: <CourseSelling></CourseSelling>
 
+        },
+        {
+          path: '/ready-products/diagnostic',
+          element: <Diagnostic></Diagnostic>
+        },
+        {
+          path: '/ready-products/pharmacy',
+          element: <Pharmacy></Pharmacy>
         }
 
       ]

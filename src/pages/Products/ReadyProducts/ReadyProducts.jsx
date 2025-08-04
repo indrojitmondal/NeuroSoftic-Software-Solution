@@ -198,7 +198,8 @@ import schoolImage from '../AllProducts/Images/eims.jpg'
 import ngoImage from './NGO/Images/ngo.jpg'
 import portfolioImage from '../ReadyProducts/PortfolioWebsites/Images/portfolio.jpg'
 import erpImage from '../AllProducts/Images/erp.jpg'
-import diagImage from '../ReadyProducts/DiagnosticAndPharmacy/Images/cover.png'
+import diagImage from '../ReadyProducts/Diagnostic/Images/one.png'
+import pharmacyImage from '../ReadyProducts/Pharmacy/Images/one.png'
 import { Link, useLocation, useNavigate } from "react-router";
 import { FaLocationArrow } from "react-icons/fa";
 import { FaArrowTrendUp } from "react-icons/fa6";
@@ -261,15 +262,22 @@ const productsAll = [
   // },
   {
     id: 9,
-    title: 'Diagnostic & Pharmacy Software',
+    title: 'Diagnostic  Software',
     image: diagImage,
-    link: '/ready-products/diagnostic-pharmacy'
+    link: '/ready-products/diagnostic'
   },
+  // {
+  //   id: 12,
+  //   title: 'Online Course Selling',
+  //   image: courseImage,
+  //   link: '/ready-products/course-selling'
+  // }
   {
-    id: 12,
-    title: 'Online Course Selling',
-    image: courseImage,
-    link: '/ready-products/course-selling'
+    id: 15,
+    title: 'Pharmacy Software',
+    image: pharmacyImage,
+    link: '/ready-products/pharmacy'
+    
   }
 ];
 const ReadyProducts = () => {
