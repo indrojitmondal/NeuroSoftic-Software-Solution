@@ -27,36 +27,28 @@ const CustomerFeedback = () => {
         }
     ]
     return (
-        <div className=''>
+        <div className='bg-gradient-to-tr from-0% to-[#9CAEE1] '>
             <div className=' w-[90%] mx-auto'>
             {/* <h1 className='text-[42px] text-center font-medium'>What Our Clients Say</h1> */}
-            <h1 className='text-4xl font-bold text-center'>
+            <h1 className='text-4xl pt-8 font-bold text-center'>
                 <span className='text-[#1A66A1]'>What Our Clients</span>{' '}
                 <span className='text-[#EB6243]'>Say</span>
             </h1>
-            <div className='mt-[40px] '>
+            <div className='  '>
 
 
                
                     <div
                 
-                variants={fadeIn('right', 0.5)}
-                initial="hidden"
-                whileInView={"show" }
-                viewport={{ once: false, amount: 0.7 }}
-                
-                className='bg-[#F2F4F6] grid grid-cols-1 gap-8 md:grid-cols-2 px-4'>
+               
+                className=' grid grid-cols-1 gap-8 md:grid-cols-2 px-4'>
 
                     {
                         feedbacks.map((fd, index) => (
                             <div key={index} className='py-10'>
                                 <img src={quoteImage} className='w-10 h-10' alt="quote" />
                                 <p className='pl-8 text-lg md:h-[180px]'> {fd.status} </p>
-                                < div style={{
-                                    backgroundImage: `url(${bgImage})`,
-                                    backgroundPosition: 'center',
-                                    backgroundSize: 'cover'
-                                }}>
+                                < div >
                                     <h1 className='text-xl py-4 font-bold text-right'>- {fd.author}</h1>
 
                                 </div>

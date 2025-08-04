@@ -12,10 +12,12 @@ const Products = () => {
         <title>Products – Neurosoftic Software Solution</title>
       </Helmet>
 
-      <HeadLine heading={'Products'}
+      <HeadLine heading={'SAAS Products'}
         subHeading={'Discover our collection of innovative and user-friendly products designed to simplify your life and empower your business.'}
       ></HeadLine>
-      <AllProducts></AllProducts> 
+     <AllProducts></AllProducts> 
+     <HeadLine heading={'Ready Products'}></HeadLine>
+      
       <ReadyProducts></ReadyProducts>
 
 

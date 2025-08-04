@@ -8,50 +8,31 @@ const credentials = [
 
 const CourierCredentialsTable = () => {
   const [isOpen, setOpen] = useState(false);
+  const toggleMenu = () => setOpen(prev => !prev);
+
   return (
-    <div className="w-[90%] mx-auto">
-
+    <div className="">
       <div className="flex mt-4 items-center gap-3">
-        <h1 className=" text-xl">CREDENTIALS</h1>
-
-        <select onChange={(e)=>setOpen(e.target.value)} defaultValue="Select" className="select outline-0 ">
-          <option disabled={true}>Select</option>
-          <option>Open</option>
-          <option>Hide</option>
-
-        </select>
+        <h1 className="text-xl font-semibold">CREDENTIALS</h1>
+        <button className="text-3xl font-bold" onClick={toggleMenu}>
+          {isOpen ? "-" : "+"}
+        </button>
       </div>
 
-  <div className="mt-4">
-  {isOpen==='Open' && (
-      <div className="w-full md:w-[80%] md:mx-auto  px-4 py-6">
-        <div className="overflow-x-auto">
-          <table className="min-w-full text-sm md:text-base border border-gray-300 rounded-lg shadow-sm">
-            <thead className="bg-gray-100 text-gray-700">
-              <tr>
-                <th className="px-4 py-3 border">Username</th>
-                <th className="px-4 py-3 border">Password</th>
-                <th className="px-4 py-3 border">Role</th>
-              </tr>
-            </thead>
-            <tbody>
-              {credentials.map((user, index) => (
-                <tr
-                  key={index}
-                  className="bg-white even:bg-gray-50 hover:bg-gray-100 transition"
-                >
-                  <td className="px-4 py-2 border whitespace-nowrap">{user.username}</td>
-                  <td className="px-4 py-2 border whitespace-nowrap">{user.pass}</td>
-                  <td className="px-4 py-2 border whitespace-nowrap">{user.role}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+      {isOpen && (
+        <div className="mt-4 px-4 py-6 space-y-4">
+          {credentials.map((user, index) => (
+            <div
+              key={index}
+              className="bg-white border border-gray-300 rounded-lg shadow-sm p-4"
+            >
+              <p><span className="font-semibold">Username:</span> {user.username}</p>
+              <p><span className="font-semibold">Password:</span> {user.pass}</p>
+              <p><span className="font-semibold">Role:</span> {user.role}</p>
+            </div>
+          ))}
         </div>
-      </div>
-     )
-   }
-  </div>
+      )}
     </div>
   );
 };

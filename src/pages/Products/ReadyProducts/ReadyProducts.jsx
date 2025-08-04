@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 
 const demoData = [
   {
@@ -193,11 +193,19 @@ const demoData = [
 import eCommerceImage from '../AllProducts/Images/ecommerce.jpg'
 import newspaperImage from '../ReadyProducts/NewsPaper/Images/news.jpg'
 import courierImage from '../ReadyProducts/Curier/Images/curier.jpg'
-import { Link, useNavigate } from "react-router";
+import posImage from '../AllProducts/Images/pos.jpg'
+import schoolImage from '../AllProducts/Images/eims.jpg'
+import ngoImage from './NGO/Images/ngo.jpg'
+import portfolioImage from '../ReadyProducts/PortfolioWebsites/Images/portfolio.jpg'
+import erpImage from '../AllProducts/Images/erp.jpg'
+import diagImage from '../ReadyProducts/DiagnosticAndPharmacy/Images/cover.png'
+import { Link, useLocation, useNavigate } from "react-router";
 import { FaLocationArrow } from "react-icons/fa";
 import { FaArrowTrendUp } from "react-icons/fa6";
+import MoreReadyProductsButton from "./components/MoreReadyProductsButton";
+import Demos from "./components/Demos";
 
-const products = [
+const productsAll = [
   
   {
     id: 1,
@@ -217,9 +225,60 @@ const products = [
     title: 'Courier Website',
     image:  courierImage,
     link: '/ready-products/courier-websites',
+  },
+  {
+    id: 4,
+    title: 'POS Software',
+    image: posImage,
+    link: '/ready-products/pos-software'
+
+  },
+  {
+    id: 5,
+    title: 'School Management Software',
+    image: schoolImage,
+    link: '/ready-products/school-software'
+
+  },
+  {
+    id: 6,
+    title: 'NGO Websites',
+    image: ngoImage ,
+    link: '/ready-products/ngo-websites'
+  }
+  ,
+  {
+    id: 8,
+    title: 'Portfolio, Corporate & Booking Websites',
+    image: portfolioImage ,
+    link: '/ready-products/portfolio-websites'
+  },
+  {
+    id: 9,
+    title: 'ERP & CRP Projects',
+    image: erpImage,
+    link: '/ready-products/erp-crp'
+  },
+  {
+    id: 10,
+    title: 'Diagnostic & Pharmacy Software',
+    image: diagImage,
+    link: '/ready-products/diagnostic-pharmacy'
   }
 ];
 const ReadyProducts = () => {
+  const location = useLocation();
+  const [more, setMore]=useState(false);
+  const [products, setProducts]=useState(productsAll);
+  useEffect(()=>{
+     const x=()=>{
+      if(location.pathname.includes('/products')){
+        setMore(true);
+        setProducts(productsAll.slice(0,6));
+      }
+     }
+     x();
+  },[])
   const navigate = useNavigate();
   const handleExplore =(link)=>{
    // console.log(link);
@@ -231,45 +290,20 @@ const ReadyProducts = () => {
     }
   return (
     <div className="w-[90%] mx-auto">
-           <h1 className="text-3xl text-center  font-bold "> <span className='text-[#126EAA]'>Our</span>  <span className='text-[#EB6243]'> Ready Products</span></h1>
+           {/* <h1 className="text-3xl text-center  font-bold "> <span className='text-[#126EAA]'>Our</span>  <span className='text-[#EB6243]'> Ready Products</span></h1> */}
 
-           <div className="grid mt-7 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-        {products?.map((service, index) => (
-          <div
-            key={index}
-            className="relative group bg-white rounded-2xl shadow hover:shadow-lg transition duration-300 overflow-hidden"
-          >
-            {/* Image with aspect ratio */}
-            <div className="relative hover:text-[#FFC107] block w-full aspect-[4/3] overflow-hidden">
-              <img
-                src={service.image}
-                alt={service.title}
-                className="w-full h-full object-cover transform group-hover:scale-110 transition duration-500 ease-in-out"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
-            </div>
+            
+           <Demos products={products}></Demos>
 
-            <div className="p-5 flex flex-col items-center text-center">
-              <div>
-                <Link
-                  onClick={()=>handleExplore(service.link)}
-                  className="text-xl flex items-center gap-2 hover:underline text-[#2F88A7] font-semibold hover:text-[#EB6243] mb-3"
-                >
-                  {service.title}
-                </Link>
 
-                <Link
-                  onClick={()=>handleExplore(service.link)}
-                  className="inline-flex gap-4 items-center bg-[#2F88A7] text-white px-4 py-1 rounded-full hover:bg-[#EB6243] transition"
-                >
-                  View Demos
-                  <FaLocationArrow />
-                </Link>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>    
+           {
+            more && <MoreReadyProductsButton></MoreReadyProductsButton>
+
+           }
+          
+
+         
+
    
     </div>
   );

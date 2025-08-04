@@ -71,11 +71,15 @@ const CourierWebsite = () => {
                             </div>
                         </div>
                     ))}
+
+<CourierCredentialsTable></CourierCredentialsTable>
+        
+
                 </div>
 
              </div>
           
-            <CourierCredentialsTable></CourierCredentialsTable>
+          
         </div>
     );
 };

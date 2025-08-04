@@ -7,9 +7,12 @@ const Projects = () => {
     return (
         <div>
              <HeadLine heading={' Projects'} subHeading={'Explore our wide range of professional services crafted to meet your digital needs.'} ></HeadLine>
+           
+             <div className='bg-[#d8dee0] pb-8'>
              <ProjectsContent></ProjectsContent>
              <NeurosofticHealthSystem></NeurosofticHealthSystem>
         
+             </div>
         </div>
     );
 };

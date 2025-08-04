@@ -34,6 +34,13 @@ import RMS from "../pages/Products/ProductLists/RMS/RMS";
 import ReadyECommerce from "../pages/Products/ReadyProducts/ECommerce/ReadyECommerce";
 import NewsPaper from "../pages/Products/ReadyProducts/NewsPaper/NewsPaper";
 import CourierWebsite from "../pages/Products/ReadyProducts/Curier/CourierWebsite";
+import ReadyPOS from "../pages/Products/ReadyProducts/POS/ReadyPOS";
+import SchoolSoftware from "../pages/Products/ReadyProducts/SchoolSoftware/SchoolSoftware";
+import NGO from "../pages/Products/ReadyProducts/NGO/NGO";
+import AllReadyProducts from "../pages/AllReadyProducts/AllReadyProducts";
+import ReadyPortfolioWebsites from "../pages/Products/ReadyProducts/PortfolioWebsites/ReadyPortfolioWebsites";
+import ERPAndCRP from "../pages/Products/ReadyProducts/ERPAndCRP/ERPAndCRP";
+import DiagnosticAndPharmacy from "../pages/Products/ReadyProducts/DiagnosticAndPharmacy/DiagnosticAndPharmacy";
 
 export const router = createBrowserRouter([
     {
@@ -166,6 +173,34 @@ export const router = createBrowserRouter([
         {
           path: '/ready-products/courier-websites',
           element: <CourierWebsite></CourierWebsite>
+        },
+        {
+          path: '/ready-products/pos-software',
+          element: <ReadyPOS></ReadyPOS>
+        },
+        {
+          path: '/ready-products/school-software',
+          element: <SchoolSoftware></SchoolSoftware>
+        },
+        {
+          path: '/ready-products/ngo-websites',
+          element: <NGO></NGO>
+        },
+        {
+          path: '/readyProducts',
+          element: <AllReadyProducts></AllReadyProducts>
+        },
+        {
+          path: '/ready-products/portfolio-websites',
+          element: <ReadyPortfolioWebsites></ReadyPortfolioWebsites>
+        },
+        {
+          path: '/ready-products/erp-crp',
+          element: <ERPAndCRP></ERPAndCRP>
+        },
+        {
+          path: '/ready-products/diagnostic-pharmacy',
+          element: <DiagnosticAndPharmacy></DiagnosticAndPharmacy>
         }
 
       ]

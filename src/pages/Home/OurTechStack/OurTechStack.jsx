@@ -54,9 +54,6 @@ const OurTechStack = () => {
     'Back-End',
     'Mobile',
     'Database',
-    'Data Scraping & AI',
-    'ORMS',
-    'Communication',
     'Payment Gateway',
   ];
 
@@ -118,6 +115,30 @@ const OurTechStack = () => {
         { name: 'NextJs', icon: <RiNextjsFill size={60} /> },
         { name: 'TypeScript', icon: <SiTypescript size={60} className="text-[#3178C6]" /> },
         { name: 'NestJS', icon: <SiNestjs size={60} className="text-[#EA2856]" /> },
+        { name: 'Selenium', icon: <SiSelenium size={60} className="text-[#01AE00]" /> },
+        { name: 'Puppeteer', icon: <SiPuppeteer size={60} className="text-[#5CC4F0]" /> },
+        { name: 'Numpy', icon: <SiNumpy size={60} className="text-[#4D77CF]" /> },
+        { name: 'Firebase', icon: <IoLogoFirebase size={60} className="text-[#DD2C00]" /> },
+        { name: 'WebSocket', icon: <img src="/webSocket.png" className="w-14 h-14" alt="WebSocket" /> },
+        { name: 'SignalR', icon: <img src="/signalIR.png" className="w-14 h-14" alt="SignalR" /> },
+        { name: 'Web RTK', icon: <SiRedux size={60} className="text-[#7B5EA7]" /> },
+        { name: 'MQTT', icon: <SiMqtt size={60} className="text-[#881E4F]" /> },
+        { name: 'SIP', icon: <FaShip size={60} className="text-green-400" /> },
+        { name: 'Prisma', icon: <SiPrisma size={60} className="text-[#31648C]" /> },
+        { name: 'Knex', icon: <SiKnexdotjs size={60} className="text-[#FF8144]" /> },
+        { name: 'SQLAlchemy', icon: <SiSqlalchemy size={60} className="text-[#778877]" /> },
+        { name: 'DJango ORM', icon: <SiDjango size={60} className="text-[#778877]" /> },
+        { name: 'Type ORM', icon: <SiTypeorm size={60} className="text-[#778877]" /> },
+        {
+          name: 'PyMongo',
+          icon: (
+            <div className="flex gap-2">
+              <SiMongodb size={40} className="text-[#47A248]" />
+              <SiPython size={40} className="text-[#3776AB]" />
+            </div>
+          ),
+        },
+      
       ],
     },
     
@@ -145,44 +166,8 @@ const OurTechStack = () => {
         { name: 'Cockroach DB', icon: <SiCockroachlabs size={60} className="text-[#6933FF]" /> },
       ],
     },
-    {
-      category: 'Data Scraping & AI',
-      content: [
-        { name: 'Selenium', icon: <SiSelenium size={60} className="text-[#01AE00]" /> },
-        { name: 'Puppeteer', icon: <SiPuppeteer size={60} className="text-[#5CC4F0]" /> },
-        { name: 'Numpy', icon: <SiNumpy size={60} className="text-[#4D77CF]" /> },
-      ],
-    },
-    {
-      category: 'Communication',
-      content: [
-        { name: 'Firebase', icon: <IoLogoFirebase size={60} className="text-[#DD2C00]" /> },
-        { name: 'WebSocket', icon: <img src="/webSocket.png" className="w-14 h-14" alt="WebSocket" /> },
-        { name: 'SignalR', icon: <img src="/signalIR.png" className="w-14 h-14" alt="SignalR" /> },
-        { name: 'Web RTK', icon: <SiRedux size={60} className="text-[#7B5EA7]" /> },
-        { name: 'MQTT', icon: <SiMqtt size={60} className="text-[#881E4F]" /> },
-        { name: 'SIP', icon: <FaShip size={60} className="text-green-400" /> },
-      ],
-    },
-    {
-      category: 'ORMS',
-      content: [
-        { name: 'Prisma', icon: <SiPrisma size={60} className="text-[#31648C]" /> },
-        { name: 'Knex', icon: <SiKnexdotjs size={60} className="text-[#FF8144]" /> },
-        { name: 'SQLAlchemy', icon: <SiSqlalchemy size={60} className="text-[#778877]" /> },
-        { name: 'DJango ORM', icon: <SiDjango size={60} className="text-[#778877]" /> },
-        { name: 'Type ORM', icon: <SiTypeorm size={60} className="text-[#778877]" /> },
-        {
-          name: 'PyMongo',
-          icon: (
-            <div className="flex gap-2">
-              <SiMongodb size={40} className="text-[#47A248]" />
-              <SiPython size={40} className="text-[#3776AB]" />
-            </div>
-          ),
-        },
-      ],
-    },
+    
+  
     
     {
       category: 'Payment Gateway',
@@ -220,7 +205,7 @@ const OurTechStack = () => {
           {stacks.map((s, i) => (
             <Link
               onClick={() => handleStack(s)}
-              className={`text-base md:text-xl border border-gray-300 rounded-2xl px-4 py-2 transition font-semibold ${
+              className={`text-base md:text-xl border border-gray-300 bg-gray-300 rounded-2xl px-4 py-2 transition font-semibold ${
                 selectedStack === s ? 'text-[#EB6243]' : ''
               }`}
               key={i}

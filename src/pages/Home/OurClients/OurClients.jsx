@@ -8,6 +8,7 @@ import m360Ict from './logos/m360.jpg';
 import res360 from './logos/res360.jpg';
 import nifty from './logos/nifty.jpg';
 import { Link } from 'react-router';
+import HeadLine from '../../../components/HeadLine/HeadLine';
 
 const OurClients = () => {
   const logos = [
@@ -42,6 +43,7 @@ const OurClients = () => {
         <span className='text-[#1A66A1]'>Our</span>{' '}
         <span className='text-[#EB6243]'>Clients</span>
       </h1>
+      {/* <HeadLine heading={'Clients'}></HeadLine> */}
 
       <div className=''>
         <Marquee pauseOnHover={true} speed={50} gradient={false}>

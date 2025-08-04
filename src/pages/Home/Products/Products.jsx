@@ -69,7 +69,7 @@ const Products = () => {
       }
     return (
 
-        <div className='bg-[#569DB4]'>
+        <div className='bg-[#C8DBE2]'>
             <h1 className='text-4xl font-bold text-center py-5' > <span className='text-[#1A66A1]'>Our</span> <span className='text-[#EB6243]'>Products</span> </h1>
              
             <div className="w-[90%] mx-auto py-5">

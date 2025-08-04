@@ -108,7 +108,7 @@ const  Category = () => {
         
          
             key={index}
-            className="border rounded-2xl p-6 shadow hover:shadow-lg hover:-translate-y-1 transition duration-300 bg-gray-200 text-center"
+            className="border  rounded-2xl p-6 shadow hover:shadow-lg hover:-translate-y-1 transition duration-300 bg-gray-200 text-center"
           >
             <div className="flex justify-center mb-3">
               {service.icon}

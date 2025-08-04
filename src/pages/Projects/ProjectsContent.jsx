@@ -4,7 +4,7 @@ import realEstateImage from './Images/realState.jpg'; // Replace with your actua
 
 const ProjectsContent = () => {
   return (
-    <div className="bg-white py-3 px-6">
+    <div className=" py-3 px-6">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
         {/* Text Content */}
         <div>
