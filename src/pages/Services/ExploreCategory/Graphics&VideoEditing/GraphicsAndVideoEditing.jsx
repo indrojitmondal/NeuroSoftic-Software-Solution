@@ -13,6 +13,7 @@ const GraphicsAndVideoEditing = () => {
             <VideoEditingPost></VideoEditingPost>
             <SocialMediaDesign></SocialMediaDesign>
             <MotionGraphics></MotionGraphics>
+            
         </div>
     );
 };

@@ -41,11 +41,11 @@ const CustomerFeedback = () => {
                     <div
                 
                
-                className=' grid grid-cols-1 gap-8 md:grid-cols-2 px-4'>
+                className=' grid grid-cols-1 md:gap-8 md:grid-cols-2 pb-3 px-4'>
 
                     {
                         feedbacks.map((fd, index) => (
-                            <div key={index} className='py-10'>
+                            <div key={index} className=''>
                                 <img src={quoteImage} className='w-10 h-10' alt="quote" />
                                 <p className='pl-8 text-lg md:h-[180px]'> {fd.status} </p>
                                <div className='flex justify-end'>

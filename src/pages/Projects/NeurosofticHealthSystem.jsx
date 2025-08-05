@@ -4,9 +4,9 @@ import { CheckCircle } from 'lucide-react';
 
 const NeurosofticHealthSystem = () => {
   return (
-    <div className=" py-3 px-6">
+    <div className="w-[90%] mx-auto">
          
-      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div className="grid py-8 md:grid-cols-2 gap-10 items-center">
 
         
 

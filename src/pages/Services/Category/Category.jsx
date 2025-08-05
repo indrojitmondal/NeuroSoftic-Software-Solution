@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { Link } from 'react-router';
 import {
@@ -96,7 +97,7 @@ const handleServices =(service)=>{
 
 const  Category = () => {
   return (
-    <div className="w-[90%] mx-auto py-5">
+    <div className=" py-5">
         
         
   
@@ -108,7 +109,7 @@ const  Category = () => {
         
          
             key={index}
-            className="border  rounded-2xl p-6 shadow hover:shadow-lg hover:-translate-y-1 transition duration-300 bg-gray-200 text-center"
+            className="border  rounded-2xl py-6   shadow hover:shadow-lg hover:-translate-y-1 transition duration-300 bg-gray-200 text-center"
           >
             <div className="flex justify-center mb-3">
               {service.icon}

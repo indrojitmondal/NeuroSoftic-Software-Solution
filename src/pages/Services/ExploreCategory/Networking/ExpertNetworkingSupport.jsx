@@ -1,5 +1,5 @@
 import React from 'react';
-import expertSupportImage from './Images/networking.jpg'; // Replace with your image path
+import expertSupportImage from './Images/3.jpg'; // Replace with your image path
 
 const ExpertNetworkingSupport = () => {
   return (

@@ -1,5 +1,5 @@
 import React from 'react';
-import fullServiceImage from './Images/hosting.jpg'; // Replace with actual image path
+import fullServiceImage from './Images/hosting3.jpg'; // Replace with actual image path
 
 const FullOnlineSetup = () => {
   return (

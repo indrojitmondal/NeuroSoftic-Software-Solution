@@ -1,5 +1,5 @@
 import React from 'react';
-import modernNetworkImage from './Images/networking.jpg'; // Replace with your image path
+import modernNetworkImage from './Images/2.jpg'; // Replace with your image path
 
 const ModernNetworkSupport = () => {
   return (

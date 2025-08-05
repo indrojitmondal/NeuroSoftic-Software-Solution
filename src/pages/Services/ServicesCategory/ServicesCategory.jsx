@@ -13,7 +13,7 @@ const ServicesCategory = () => {
         <div className='min-h-screen bg-fixed bg-[#2F88A7] services-item bg-cover bg-center py-10'>
       
 
-      <div className='w-[90%] md:w-[80%] mx-auto'>
+      <div className='w-[90%]  mx-auto'>
         {/* <h1 className='text-4xl text-center text-white font-bold py-5'>
           Our  Services 
         </h1> */}

@@ -1,5 +1,5 @@
 import React from 'react';
-import hostingImage from './Images/hosting.jpg'; // Replace with actual image path
+import hostingImage from './Images/hosting2.jpg'; // Replace with actual image path
 
 const SecureHosting = () => {
   return (

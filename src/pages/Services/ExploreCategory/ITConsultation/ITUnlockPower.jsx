@@ -1,5 +1,5 @@
 import React from 'react';
-import techPowerImage from './Images/itConsultation.jpg'; // Replace with actual path
+import techPowerImage from './Images/3.jpg'; // Replace with actual path
 
 const ITUnlockPower = () => {
   return (

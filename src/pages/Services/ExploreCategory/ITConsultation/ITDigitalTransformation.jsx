@@ -1,5 +1,5 @@
 import React from 'react';
-import digitalTransformImage from './Images/itConsultation.jpg'; // Replace with actual path
+import digitalTransformImage from './Images/2.jpg'; // Replace with actual path
 
 const ITDigitalTransformation = () => {
   return (
